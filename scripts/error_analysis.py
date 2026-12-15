@@ -13,7 +13,8 @@ Categories (from the project instructions):
   1. Untranslated Tokens (OOV)        - output still contains source-language words
   2. Morphological / Prefix errors    - right word stems, wrong affix / inflected form
   3. Word Order / Syntactic           - right words, wrong order
-  4. Other (lexical / meaning)        - wrong word choice
+  4. Other (lexical / meaning)        - wrong word choice (evidence names the words, and any
+                                        source word never seen in training = OOV)
 The category is assigned by RULES (a first pass). Review the `category` column by hand and
 correct it in the CSV (`reviewed_category`) before reporting - rules are not a linguist.
 """
@@ -34,37 +35,38 @@ def toks(s):
     return WORD.findall(str(s).lower())
 
 
-def common_prefix(a, b):
-    n = 0
-    for x, y in zip(a, b):
-        if x != y:
-            break
-        n += 1
-    return n
+def train_source_vocab(direction):
+    """Bikol words seen in training - a source word outside this set is out-of-vocabulary (OOV)."""
+    train = pd.read_csv(ROOT / "data" / "processed" / "train.csv", keep_default_na=False)
+    return {w for s in train[direction.split("-")[0]] for w in toks(s)}
 
 
-def categorise(source, ref, hyp):
+def categorise(source, ref, hyp, train_vocab=frozenset()):
+    """Rule-based first pass. Returns (category, evidence)."""
     s, r, h = toks(source), toks(ref), toks(hyp)
+    oov = [w for w in s if train_vocab and w not in train_vocab]
+    oov_note = f"; source word(s) unseen in training: {', '.join(oov)}" if oov else ""
     if not h:
-        return "Other (lexical / meaning)", "empty output"
-    # 1. untranslated: hypothesis words copied from the source that are not in the reference
+        return "Other (lexical / meaning)", "empty output" + oov_note
+    # 1. untranslated: output words copied from the source that are not in the reference
     copied = [w for w in h if w in set(s) and w not in set(r)]
     if len(copied) / len(h) >= 0.3:
-        return "Untranslated Tokens (OOV)", f"copied from source: {', '.join(copied[:4])}"
-    # 3. word order: same bag of words, different sequence
-    if sorted(h) == sorted(r) or (set(h) == set(r) and len(h) == len(r)):
-        return "Word Order / Syntactic", "same words, different order"
-    # 2. morphological: unmatched word pairs sharing a stem (>=3 chars) but differing in affix
+        return "Untranslated Tokens (OOV)", f"copied from source: {', '.join(copied[:4])}" + oov_note
+    # 2. word order: the words they share appear in a different order
+    shared_h = [w for w in h if w in set(r)]
+    shared_r = [w for w in r if w in set(h)]
+    if sorted(h) == sorted(r) or (len(shared_h) >= 2 and sorted(shared_h) == sorted(shared_r) and shared_h != shared_r):
+        return "Word Order / Syntactic", "same words, different order" + oov_note
+    # 3. morphological: an unmatched word pair sharing a stem but differing in affix/inflection
     miss_h = [w for w in h if w not in set(r)]
     miss_r = [w for w in r if w not in set(h)]
     pairs = [(x, y) for x in miss_h for y in miss_r
              if len(x) >= 3 and len(y) >= 3 and SequenceMatcher(None, x, y).ratio() >= 0.7]
     if pairs:
-        return "Morphological / Prefix", f"{pairs[0][0]} vs {pairs[0][1]}"
-    # high overlap, different order of some words
-    if len(set(h) & set(r)) / max(len(set(r)), 1) >= 0.7:
-        return "Word Order / Syntactic", "most words match, order differs"
-    return "Other (lexical / meaning)", "different word choice"
+        return "Morphological / Prefix", f"'{pairs[0][0]}' instead of '{pairs[0][1]}'" + oov_note
+    # 4. otherwise a wrong word choice; name the words that differ
+    diff = f"'{' '.join(miss_h) or '-'}' instead of '{' '.join(miss_r) or '-'}'"
+    return "Other (lexical / meaning)", "wrong word: " + diff + oov_note
 
 
 def md_cell(x):
@@ -115,7 +117,8 @@ def main():
         print(f"WARNING: only {len(wrong)} test sentences are wrong; all of them are listed (spec asks for 30-50).")
     worst = wrong.sort_values("sent_chrf").head(a.n).copy()
 
-    cats = [categorise(s, r, h) for s, r, h in zip(worst["source"], worst["reference"], worst["finetuned"])]
+    vocab = train_source_vocab(a.direction)
+    cats = [categorise(s, r, h, vocab) for s, r, h in zip(worst["source"], worst["reference"], worst["finetuned"])]
     worst["category"] = [c[0] for c in cats]
     worst["evidence"] = [c[1] for c in cats]
     worst["reviewed_category"] = ""   # fill in by hand: rules are only a first pass
