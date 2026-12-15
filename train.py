@@ -73,6 +73,7 @@ def plot_losses(train, val, best_epoch, direction, path):
     ax.plot(*zip(*val), marker="s", label="Validation loss")
     ax.axvline(best_epoch, color="grey", linestyle="--", label=f"Best val loss (epoch {best_epoch}) - kept")
     ax.set(xlabel="Epoch", ylabel="Cross-entropy loss", title=f"LoRA fine-tuning, {direction}")
+    ax.xaxis.set_major_locator(matplotlib.ticker.MaxNLocator(integer=True))
     ax.legend()
     fig.tight_layout()
     fig.savefig(path, dpi=150)
@@ -171,7 +172,7 @@ def main():
         {"train": train_l, "val": val_l, "best_epoch": best_epoch, "best_val_loss": best_val}, indent=2))
     plot_losses(train_l, val_l, best_epoch, a.direction, RESULTS / f"loss_curve_{tag}.png")
 
-    config = vars(a) | {
+    config = vars(a) | {"epochs": args.num_train_epochs,
         "base_model": BASE_MODEL, "target_modules": ["q_proj", "v_proj"], "optimizer": "AdamW (adamw_torch)",
         "schedule": "linear decay after warmup", "seed": SEED, "src_code": NLLB_CODE[src], "tgt_code": NLLB_CODE[tgt],
         "train_rows": len(splits["train"]), "val_rows": len(splits["val"]),
