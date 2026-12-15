@@ -98,7 +98,8 @@ def main():
 
     set_seed(SEED)
     src, tgt = a.direction.split("-")
-    out = ROOT / "models" / a.direction
+    # smoke runs go to their own folder so they can never overwrite a real adapter
+    out = ROOT / "models" / (a.direction + ("-smoke" if a.smoke else ""))
     out.mkdir(parents=True, exist_ok=True)
     RESULTS.mkdir(exist_ok=True)
 
