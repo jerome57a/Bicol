@@ -35,14 +35,14 @@
 
 Bikol running words found in the Tagalog vocabulary: 49.2%
 
-## Bikol vs reference corpus (report Table 2.4): Tagalog side of this parallel corpus (no external file found)
+## Bikol vs reference corpus (report Table 2.4): Tatoeba Tagalog sentences (79743 sentences, CC BY 2.0 FR)
 
 | Measure | Bikol corpus | Reference |
 |---|---|---|
-| Mean sentence length (words) | 4.6 | 4.49 |
-| TTR on 6730 tokens (size-matched) | 0.0296 | 0.0309 |
-| Bikol word types found in reference (%) | 41.0 | n/a |
-| Bikol running words found in reference (%) | 49.2 | n/a |
+| Mean sentence length (words) | 4.6 | 7.71 |
+| TTR on 6902 tokens (size-matched) | 0.029 | 0.1888 |
+| Bikol word types found in reference (%) | 53.5 | n/a |
+| Bikol running words found in reference (%) | 64.02 | n/a |
 
 ## OOV rate vs training vocabulary (%)
 

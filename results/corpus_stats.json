@@ -84,19 +84,19 @@
   },
   "bcl_tokens_covered_by_tgl_vocab_pct": 49.2,
   "reference_comparison": {
-    "reference_name": "Tagalog side of this parallel corpus (no external file found)",
-    "reference_sentences": 1500,
+    "reference_name": "Tatoeba Tagalog sentences (79743 sentences, CC BY 2.0 FR)",
+    "reference_sentences": 79743,
     "mean_sentence_length": {
       "bcl": 4.6,
-      "reference": 4.49
+      "reference": 7.71
     },
-    "ttr_size_matched_tokens": 6730,
+    "ttr_size_matched_tokens": 6902,
     "ttr_size_matched": {
-      "bcl": 0.0296,
-      "reference": 0.0309
+      "bcl": 0.029,
+      "reference": 0.1888
     },
-    "pct_bcl_types_in_reference": 41.0,
-    "pct_bcl_tokens_in_reference": 49.2
+    "pct_bcl_types_in_reference": 53.5,
+    "pct_bcl_tokens_in_reference": 64.02
   },
   "oov_vs_train_pct": {
     "val": {
