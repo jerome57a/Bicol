@@ -1,0 +1,8 @@
+{
+  "direction": "bcl-eng",
+  "adapter_size_mb": 9.5,
+  "local_path": "models/bcl-eng/adapter",
+  "reload_test_input": "Maduman si Pedro sa baybayon aban aban.",
+  "reload_test_output": "Pedro will go to the beach later.",
+  "hub_url": "https://huggingface.co/jerome57a/nllb-bikol-caramoan-bcl-eng"
+}

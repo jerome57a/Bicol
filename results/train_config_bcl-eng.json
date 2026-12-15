@@ -1,0 +1,32 @@
+{
+  "direction": "bcl-eng",
+  "epochs": 20,
+  "rank": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "lr": 0.0003,
+  "batch_size": 16,
+  "warmup_steps": 50,
+  "max_len": 64,
+  "patience": 0,
+  "smoke": false,
+  "base_model": "facebook/nllb-200-distilled-600M",
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "optimizer": "AdamW (adamw_torch)",
+  "schedule": "linear decay after warmup",
+  "seed": 42,
+  "src_code": "tgl_Latn",
+  "tgt_code": "eng_Latn",
+  "train_rows": 1050,
+  "val_rows": 225,
+  "trainable_params": 2359296,
+  "total_params": 617433088,
+  "epochs_run": 20,
+  "best_epoch": 20,
+  "best_val_loss": 0.1092,
+  "training_minutes": 3.9,
+  "gpu": "Tesla T4"
+}

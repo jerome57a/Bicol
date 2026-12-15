@@ -1,0 +1,8 @@
+{
+  "direction": "bcl-tgl",
+  "adapter_size_mb": 9.5,
+  "local_path": "models/bcl-tgl/adapter",
+  "reload_test_input": "Maduman si Pedro sa baybayon aban aban.",
+  "reload_test_output": "Pupunta si Pedro sa dalampasigan mamaya.",
+  "hub_url": "https://huggingface.co/jerome57a/nllb-bikol-caramoan-bcl-tgl"
+}

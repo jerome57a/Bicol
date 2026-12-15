@@ -1,0 +1,226 @@
+id,source,reference,zeroshot,finetuned
+bcl00000,Ikan sugok si Lolo.,Grandpa has eggs.,Give your grandfather a hug.,Grandpa has eggs.
+bcl00004,Mabakar ako ning butong.,I'm going to buy young coconuts.,I can carry this bag.,I'm going to buy young coconuts.
+bcl00038,Mabakar si Lola ning lubod.,Grandma will buy a rope.,Grandma is very good at this.,Grandma will buy a rope.
+bcl00076,Ikan sugok si Kuya.,Kuya has eggs.,Give my brother a kick.,Kuya has eggs.
+bcl00077,Bitbiton mo daw an kuwarta.,Please carry the money.,It's like you're spending the money.,Please carry the money.
+bcl00081,Ikan lubod si Maria.,Maria has a rope.,Mary is a fisherman.,Maria has a rope.
+bcl00088,Makaon kita ta malipot.,Let's eat because it's cold.,Let's eat you up.,Let's eat because it's cold.
+bcl00098,Magrakat kita aban aban.,Let's walk later.,Let's go for a walk.,Let's walk later.
+bcl00100,Gusto ni Maria ning lobe.,Maria wants coconuts.,Maria loved this lobe.,Maria wants coconuts.
+bcl00159,Mahapdos an kamot ko.,My hand hurts.,My hand is swollen.,My hand hurts.
+bcl00160,Ikan lubod si Lola.,Grandma has a rope.,Grandma is a fisherman.,Grandma has a rope.
+bcl00168,Ikan kamo hotdog?,Do you have hotdogs?,Can I get you a hot dog?,Do you have hotdogs?
+bcl00194,Dakol lobe sa bukid.,There are many coconuts at the field.,Large lobe in the field.,There are many coconuts at the field.
+bcl00201,Dakol haras sa bukid.,There are many snakes at the field.,Hardly in the field.,There are many snakes at the field.
+bcl00209,Gusto ni Juan ning bulaklak.,Juan wants flowers.,John wanted this flower.,Juan wants flowers.
+bcl00211,Dakol kurasmag sa tindahan.,There are many cats at the store.,Big shot at the store.,There are many young coconuts at the store.
+bcl00215,Bitbiton mo daw an bulaklak.,Please carry the flower.,It's like planting a flower.,Please carry the flower.
+bcl00238,Makarigos kita ta mainit.,Let's take a bath because it's hot.,Let's take a hot shower.,Let's take a bath because it's hot.
+bcl00245,Ikan lubod si Juan.,Juan has a rope.,John is a fisherman.,Juan has a rope.
+bcl00263,Kuhaon mo daw an tsinelas.,Please get the slippers.,It's as if you're taking away the cinnamon.,Please get the slippers.
+bcl00264,Sain an lobe ko?,Where is my coconut?,Where's my lobe?,Where is my coconut?
+bcl00268,Mauli kita aban aban.,Let's go home later.,I'll take you home.,Let's go home later.
+bcl00282,Sain an butong ko?,Where is my young coconut?,Where's my bag?,Where is my young coconut?
+bcl00285,Mae lubod si Nanay.,Mom has no rope.,My mother was very good.,Mom has no rope.
+bcl00311,Magrakat kita ta mauran.,Let's walk because it's going to rain.,Let's go for a walk in the rain.,Let's walk because it's going to rain.
+bcl00314,Ibitay mo daw an samhod.,Please hang up the broom.,It's like you're hanging up your coat.,Please hang up the broom.
+bcl00328,Gusto ni Tatay ning butong.,Dad wants young coconuts.,Dad wanted this bag.,Dad wants young coconuts.
+bcl00333,Mae bado si Tita.,Auntie has no clothes.,Aunt Mae is dressed.,Auntie has no clothes.
+bcl00354,Ikan kamo lubod?,Do you have a rope?,Are you going to fish?,Do you have a rope?
+bcl00358,Mae bulaklak si Maria.,Maria has no flowers.,Mary is a flower.,Maria has no flowers.
+bcl00359,Gusto ni Ate ning bulaklak.,Ate wants flowers.,Sister wanted this flower.,Ate wants flowers.
+bcl00362,Banlihan mo daw an cellphone.,Please replace the cellphone.,It's like turning on your cell phone.,Please replace the cellphone.
+bcl00374,Sain an tubig ko?,Where is my water?,Where's my water?,Where is my water?
+bcl00377,Dakol lobe sa baybayon.,There are many coconuts at the beach.,Large lobe on the shore.,There are many coconuts at the beach.
+bcl00393,Ini an bado ni Ana.,These are Ana's clothes.,This is Anna's dress.,This is Ana's clothes.
+bcl00399,Masiram an tubig.,The water is delicious.,The water is sparkling.,The water is nice.
+bcl00407,Mabakar ako ning tubig.,I'm going to buy water.,I can get this water.,I'm going to buy water.
+bcl00408,Gusto ko ning sugok.,I want eggs.,I'd like this shot.,I want eggs.
+bcl00417,Mahali kita ta malipot.,Let's leave because it's cold.,Let's get you in the car.,Let's sit down because it's cold.
+bcl00431,Mae bulaklak si Tito.,Uncle has no flowers.,Tito is a flower.,Uncle has no flowers.
+bcl00449,Mamila ining kuwarta?,How much is this money?,What is this money?,How much is this money?
+bcl00453,Mae bado si Ana.,Ana has no clothes.,Ana is dressed.,Ana has no clothes.
+bcl00501,Marhay an bukid.,The field is nice.,The field is fertile.,The field is nice.
+bcl00506,Dakol kurasmag sa baybayon.,There are many cats at the beach.,There's plenty of water on the beach.,There are many snakes at the beach.
+bcl00515,Mae bado si Tito.,Uncle has no clothes.,Titus is dressed.,Uncle has no clothes.
+bcl00521,Dakol bulaklak sa bukid.,There are many flowers at the field.,Flowers in the field.,There are many flowers at the field.
+bcl00528,Mae bulaklak si Ate.,Ate has no flowers.,Aunt Mae is a flower.,Ate has no flowers.
+bcl00536,Ini an bado ni Juan.,These are Juan's clothes.,This is John's dress.,This is Juan's clothes.
+bcl00544,Dakol haras sa harong.,There are many snakes at the house.,Close to the harbour.,There are many snakes at the house.
+bcl00552,Gusto ni Pedro ning lobe.,Pedro wants coconuts.,Peter wanted this lobe.,Pedro wants coconuts.
+bcl00577,Makaon kita ta mauran.,Let's eat because it's going to rain.,Let's eat in the rain.,Let's eat because it's going to rain.
+bcl00578,Mae lubod si Ate.,Ate has no rope.,Aunt Mae is very busy.,Ate has no rope.
+bcl00595,Kuhaon mo daw an cellphone.,Please get the cellphone.,It's like picking up your cell phone.,Please get the cellphone.
+bcl00599,Dakol kurasmag sa bukid.,There are many cats at the field.,There's a lot going on in the fields.,There are many young coconuts at the field.
+bcl00621,Bitbiton mo daw an butong.,Please carry the young coconut.,It's like you're wrapping the bag.,Please carry the young coconut.
+bcl00623,Makaturog kita ta pagar na kita.,Let's sleep because we're tired.,Let's get some sleep.,Let's sleep because we're tired.
+bcl00635,Ikan sugok si Tatay.,Dad has eggs.,Give my father a kick.,Dad has food.
+bcl00637,Mag untad kita ta mauran.,Let's sit down because it's going to rain.,Let's get it raining.,Let's sit down because it's going to rain.
+bcl00639,Mamila ining lobe?,How much is this coconut?,What about this lobe?,How much is this coconut?
+bcl00646,Mabakar si Pedro ning lubod.,Pedro will buy a rope.,Peter was able to climb this hill.,Pedro will buy a rope.
+bcl00647,Gusto ni Juan ning butong.,Juan wants young coconuts.,John wanted this bag.,Juan wants young coconuts.
+bcl00659,Marhay an harong.,The house is nice.,The harvest is harvested.,The house is nice.
+bcl00680,Mag inom kita ning tubig ta pagar na kita.,Let's drink water because we're tired.,I'll drink this water to make you happy.,Let's drink water because we're tired.
+bcl00692,Gusto ni Ate ning butong.,Ate wants young coconuts.,Sister wanted this bag.,Ate wants young coconuts.
+bcl00697,Mahali kita aban aban.,Let's leave later.,I'll give you a lift.,Let's eat later.
+bcl00704,Magloog kita aban aban.,Let's go in later.,We're going to take a shower.,Let's go in later.
+bcl00729,Magdaragan kita ta malipot.,Let's run because it's cold.,Let's run for it.,Let's run because it's cold.
+bcl00738,Mag untad kita ta mainit.,Let's sit down because it's hot.,Let's keep you warm.,Let's sit down because it's hot.
+bcl00747,Banlihan mo daw an lubod.,Please replace the rope.,It's like you're on the edge of a cliff.,Please replace the rope.
+bcl00757,Mauli kita ta mauran.,Let's go home because it's going to rain.,Let's go home in the rain.,Let's go home because it's going to rain.
+bcl00764,Bitbiton mo daw an sira.,Please carry the food.,It's as if you're covering up the damage.,Please carry the food.
+bcl00801,Dakol bulaklak sa harong.,There are many flowers at the house.,A bunch of flowers in the bush.,There are many flowers at the house.
+bcl00818,Gusto ko ning tubig.,I want water.,I want this water.,I want water.
+bcl00835,Mag untad kita ngunyan.,Let's sit down now.,I'll see you in a minute.,Let's sit down now.
+bcl00841,Gusto ko ning bado.,I want clothes.,I want this dress.,I want clothes.
+bcl00851,Bitbiton mo daw an sugok.,Please carry the egg.,It's like you're pulling the trigger.,Please carry the egg.
+bcl00879,Gusto ko ning sira.,I want food.,I want this broken.,I want food.
+bcl00881,Mabakar ako ning sira.,I'm going to buy food.,I'm going to get this broken.,I'm going to buy food.
+bcl00882,Mamila ining tubig?,How much is this water?,What's this water?,How much is this water?
+bcl00888,Gusto ni Lolo ning bulaklak.,Grandpa wants flowers.,Grandpa wanted this flower.,Grandpa wants flowers.
+bcl00892,Mabakar si Tito ning lubod.,Uncle will buy a rope.,Titus is very good at this.,Uncle will buy a rope.
+bcl00893,Ikan kamo bado?,Do you have clothes?,Will I give you clothes?,Do you have clothes?
+bcl00901,Magrakat kita ngunyan.,Let's walk now.,I'm going to make a run for it.,Let's walk now.
+bcl00903,Masiram an lobe.,The coconut is delicious.,The lobe is wet.,The coconut is delicious.
+bcl00910,Magdaragan kita aban aban.,Let's run later.,Let's run with the armour.,Let's run later.
+bcl00917,Ikan kamo sugok?,Do you have eggs?,Are you going to get a kick out of it?,Do you have food?
+bcl00921,Mahapdos an tuhod ko.,My knee hurts.,My knee is pregnant.,My knee hurts.
+bcl00923,Mabakar ako ning samhod.,I'm going to buy a broom.,I can get this dress.,I'm going to buy a broom.
+bcl00929,Magdaragan kita ta mainit.,Let's run because it's hot.,Let's run in the heat.,Let's run because it's hot.
+bcl00941,Gusto ni Ana ning butong.,Ana wants young coconuts.,Ana wanted this bag.,Ana wants young coconuts.
+bcl00963,Mamila ining bado?,How much are these clothes?,What is this dress?,How much is this clothes?
+bcl00978,Magloog kita ta malipot.,Let's go in because it's cold.,Let's get you out of here.,Let's go in because it's cold.
+bcl00986,Sain an sugok ko?,Where is my egg?,Where am I going?,Where is my egg?
+bcl01001,Bakaron mo daw ako ning manok.,Please buy me some chicken.,You cook me like a chicken.,Please buy me some chicken.
+bcl01003,Itom an bulaklak ko.,My flower is black.,My flower is black.,My flower is black.
+bcl01005,Ikan akong sampulong bangka.,I have ten boats.,Give me a boat.,I have ten boats.
+bcl01007,Mae na kitang asukar.,We have no more sugar.,You've got sugar.,We have no more sugar.
+bcl01014,Sain an kurasmag?,Where is the cat?,Where's the catch?,Where is the egg?
+bcl01016,Marhay man ako.,I'm fine.,I'm going to be sad.,I'm happy.
+bcl01018,Magsurat kita sa aga.,Let's write in the morning.,I'll write you in the morning.,Let's write in the morning.
+bcl01019,Bakaron mo daw ako ning baboy.,Please buy me some pork.,You're feeding me like a pig.,Please buy me some pork.
+bcl01026,Ikan akong tulong baboy.,I have three pigs.,"Give me some help, pig.",I have three pigs.
+bcl01038,Ikan akong tulong saging.,I have three bananas.,Give me some rice.,I have three bananas.
+bcl01039,Ikan akong tulong bulaklak.,I have three flowers.,Give me some flowers.,I have three flowers.
+bcl01043,Harani na an baybayon.,The beach is near now.,The beach is near.,The beach is near now.
+bcl01045,Masiram an kape digdi.,The coffee here is delicious.,The coffee is sour.,The coffee here is delicious.
+bcl01046,Mangisda kita sa banggi.,Let's go fishing at night.,I'll fish in the reef.,Let's go fishing at night.
+bcl01049,Magbasa kita ning libro aban aban.,Let's read a book later.,I'm going to read this book.,Let's read this book later.
+bcl01052,Asul an bulaklak ko.,My flower is blue.,My flower is blue.,My flower is blue.
+bcl01053,Maduman ka ba sa dagat?,Are you going to the sea?,Can you get to the sea?,Are you going to the sea?
+bcl01055,Ikan akong sarong ido.,I have one dog.,I'm going to get some eggs.,I have one dog.
+bcl01060,Ikan akong anom na bulaklak.,I have six flowers.,Give me some flowers.,I have six flowers.
+bcl01062,Ikan akong apat na bangka.,I have four boats.,Give me four boats.,I have four boats.
+bcl01065,Nagdadaragan an kalabaw.,The carabao is running.,The storm is brewing.,The carabao is running.
+bcl01067,Magbasa kita ning libro sa hapon.,Let's read a book in the afternoon.,I'll read this book in the afternoon.,Let's read this book in the afternoon.
+bcl01071,Mae na kitang baboy.,We have no more pork.,You are a pig.,We have no more pigs.
+bcl01073,Pula an bangka ko.,My boat is red.,My boat is red.,My boat is red.
+bcl01076,Ikan akong sarong kurasmag.,I have one cat.,Give me a shot.,I have one catcher.
+bcl01099,Ikan akong sampulong ido.,I have ten dogs.,I'll give you ten eggs.,I have ten dogs.
+bcl01106,Nagkakakan an ido.,The dog is eating.,The egg is feeding.,The dog is eating.
+bcl01109,Dakol an isda sa dagat.,There are many fish in the sea.,The sea is full of fish.,There are many fish at sea.
+bcl01111,Ikan akong anom na baboy.,I have six pigs.,Feed me some pigs.,I have six pigs.
+bcl01113,Ikan akong walong bulaklak.,I have eight flowers.,Give me eight flowers.,I have eight flowers.
+bcl01114,Mabakar kita ning mantika sa palengke.,Let's buy cooking oil at the market.,I'll get you this carpet on the market.,Let's buy coconuts at the market.
+bcl01115,Bakaron mo daw ako ning gatas.,Please buy me some milk.,It's like you're cooking me this milk.,Please buy me some milk.
+bcl01118,Ikan akong apat na kalabaw.,I have four carabaos.,Give me four more.,I have four carabaos.
+bcl01122,Maglaro kita ngunyan.,Let's play now.,Let's play a game.,Let's play now.
+bcl01124,Ikan akong duwang bulaklak.,I have two flowers.,Give me two flowers.,I have two flowers.
+bcl01130,Asul an bado ko.,My clothes are blue.,My dress is blue.,My clothes are blue.
+bcl01146,Magsayaw kita sa banggi.,Let's dance at night.,Let's dance on the dance floor.,Let's dance at night.
+bcl01147,Magkanta kita sa banggi.,Let's sing at night.,I'll sing you a song.,Let's sing at noon.
+bcl01148,Berde an bulaklak ko.,My flower is green.,My flower is green.,My flower is green.
+bcl01149,Magkanta kita sa aga.,Let's sing in the morning.,I'll sing to you in the morning.,Let's sing in the morning.
+bcl01154,Ibalik mo daw an samhod.,Please return the broom.,It's as if you're returning the suit.,Please return the broom.
+bcl01155,Mainit aban aban.,It's hot later.,It's very hot.,It's hot later.
+bcl01156,Lutuon mo daw an isda.,Please cook the fish.,It's like swallowing the fish.,Please cook the fish.
+bcl01158,Itom an lapis ko.,My pencil is black.,My pencil is black.,My pencil is black.
+bcl01169,Maduman ka ba sa ilog?,Are you going to the river?,Can you get to the river?,Are you going to the river?
+bcl01174,Mae na kitang saging.,We have no more bananas.,I'm going to make you a banana.,We have no more bananas.
+bcl01179,Mae na kitang isda.,We have no more fish.,You're a fish.,We have no more fish.
+bcl01181,Magsayaw kita aban aban.,Let's dance later.,Let's have a dance.,Let's dance later.
+bcl01187,Pula an tsinelas ko.,My slippers are red.,My skin is red.,My slippers are red.
+bcl01188,Harayo pa an eskuwela?,Is the school still far?,How far is school?,Is the school still far?
+bcl01191,Ikan akong limang bangka.,I have five boats.,Give me five boats.,I have five boats.
+bcl01192,Berde an tsinelas ko.,My slippers are green.,My cinnamon is green.,My slippers are green.
+bcl01199,Ikan akong duwang lapis.,I have two pencils.,Give me two pencils.,I have two pencils.
+bcl01201,Ikan akong sampulong libro.,I have ten books.,Give me a tenth book.,I have ten books.
+bcl01205,Ikan akong sarong bangka.,I have one boat.,Give me a sailing boat.,I have a boat.
+bcl01208,Ikan akong walong baboy.,I have eight pigs.,I feed eight pigs.,I have eight pigs.
+bcl01213,Masiram an mangga digdi.,The mangoes here are delicious.,The mango poodle is sparkling.,The mango here is delicious.
+bcl01216,Mangisda kita sa aga.,Let's go fishing in the morning.,I'll go fishing in the morning.,Let's go fishing in the morning.
+bcl01218,Berde an libro ko.,My book is green.,My book is green.,My book is green.
+bcl01222,Ikan akong siyam na bulaklak.,I have nine flowers.,Give me nine flowers.,I have nine flowers.
+bcl01223,Ikan akong pitong libro.,I have seven books.,Give me seven books.,I have seven books.
+bcl01225,Mauran sa udtong.,It's going to rain at noon.,It's raining in the afternoon.,It's going to rain at noon.
+bcl01226,Mauran sa aga.,It's going to rain in the morning.,It rains in the morning.,It's going to rain in the morning.
+bcl01234,Magbasa kita ning libro sa banggi.,Let's read a book at night.,I'm going to read this book in the trunk.,Let's read this book at night.
+bcl01241,Harani na an tindahan.,The store is near now.,The store is close.,The store is near now.
+bcl01243,Bakaron mo daw ako ning sibuyas.,Please buy me some onions.,You cook me like an onion.,Please buy me some onions.
+bcl01247,Mabakar kita ning gatas sa palengke.,Let's buy milk at the market.,I'll take this milk to the market.,Let's buy milk at the market.
+bcl01248,Mainit an buhangin ngunyan.,The sand is hot now.,The sand is so hot.,The wind is hot now.
+bcl01253,Ikan akong tulong lapis.,I have three pencils.,Give me a pencil.,I have three pencils.
+bcl01254,Maduman ka ba sa palengke?,Are you going to the market?,Can you get to the market?,Are you going to the market?
+bcl01261,Mag-ampo kita sa banggi.,Let's pray at night.,I'll pray to the enemy.,Let's pray at night.
+bcl01262,Magbasa kita ning libro sa aga.,Let's read a book in the morning.,I'll read this book in the morning.,Let's read this book in the morning.
+bcl01266,Ikan akong sarong baboy.,I have one pig.,Feed me a pig's ass.,I have one pig.
+bcl01267,Berde an bado ko.,My clothes are green.,My dress is green.,My clothes are green.
+bcl01273,Malipot sa hapon.,It's cold in the afternoon.,It's dark in the afternoon.,It's cold in the afternoon.
+bcl01274,Pula an cellphone ko.,My cellphone is red.,My cell phone is red.,My cellphone is red.
+bcl01276,Harayo pa an ilog?,Is the river still far?,How far is the river?,Is the river still far?
+bcl01282,Ikan akong anom na kalabaw.,I have six carabaos.,Give me anything more.,I have six carabaos.
+bcl01283,Mae na kitang manok.,We have no more chicken.,You're a chicken now.,We have no more chickens.
+bcl01286,Nagdadaragan an manok.,The chicken is running.,The chicken is running.,The chicken is running.
+bcl01292,Puti an bulaklak ko.,My flower is white.,My flower is white.,My flower is white.
+bcl01293,Gamiton mo daw an bag.,Please use the bag.,You look like you're carrying the bag.,Please use the bag.
+bcl01294,Nagkakakan an baboy.,The pig is eating.,The pig is eating.,The pig is eating.
+bcl01307,Itom an bangka ko.,My boat is black.,My boat is black.,My boat is black.
+bcl01309,Ikan akong pitong kurasmag.,I have seven cats.,Give me seven shots.,I have seven cats.
+bcl01310,Ikan akong walong libro.,I have eight books.,Give me eight books.,I have eight books.
+bcl01331,Lutuon mo daw an manok.,Please cook the chicken.,It's like eating a chicken.,Please cook the chicken.
+bcl01337,Ikan akong siyam na ido.,I have nine dogs.,Give me nine eggs.,I have nine dogs.
+bcl01345,Mahangin sa aga.,It's windy in the morning.,Breathe in the morning.,It's windy in the morning.
+bcl01350,Marhay na hapon.,Good afternoon.,It's late afternoon.,Good afternoon.
+bcl01354,Ikan akong limang saging.,I have five bananas.,Give me five bananas.,I have five bananas.
+bcl01355,Ikan akong limang manok.,I have five chickens.,I feed five chickens.,I have five chickens.
+bcl01357,Sain an ido?,Where is the dog?,Where's the egg?,Where is the egg?
+bcl01363,Ikan akong pitong baboy.,I have seven pigs.,I feed seven pigs.,I have seven pigs.
+bcl01367,Mauran sa banggi.,It's going to rain at night.,It's raining in the rain.,It's going to rain at night.
+bcl01374,Ikan akong sampulong kalabaw.,I have ten carabaos.,Give me a tenth more.,I have ten carabaos.
+bcl01378,Masiram an mantika digdi.,The cooking oil here is delicious.,The pencil is wet.,The coconut here is delicious.
+bcl01379,Nagdadaragan an baboy.,The pig is running.,The pig is running.,The pig is running.
+bcl01393,Malipot an tubig sa dagat.,The water in the sea is cold.,The water in the sea is turbulent.,The water at the sea is cold.
+bcl01395,Gamiton mo daw an samhod.,Please use the broom.,You look like you're wearing a helmet.,Please use the broom.
+bcl01396,Masiram an gatas digdi.,The milk here is delicious.,The milk is sour.,The milk here is delicious.
+bcl01404,Harani na an ilog.,The river is near now.,The river is near.,The river is near now.
+bcl01408,Nagdadaragan an kurasmag.,The cat is running.,The sight is coming.,The cat is running.
+bcl01410,Asul an tsinelas ko.,My slippers are blue.,My hair is blue.,My slippers are blue.
+bcl01413,Pula an libro ko.,My book is red.,My book is red.,My book is red.
+bcl01414,Maglaro kita sa banggi.,Let's play at night.,Let's play the dice.,Let's play at night.
+bcl01416,Mabakar kita ning isda sa palengke.,Let's buy fish at the market.,I'll take this fish to the market.,Let's buy fish at the market.
+bcl01418,Ikan misa ngunyan na aga.,There is Mass this morning.,Mass in the morning.,It's breakfast morning.
+bcl01419,Pula an lapis ko.,My pencil is red.,My pencil is red.,My pencil is red.
+bcl01421,Lutuon mo daw an mangga.,Please cook the mangoes.,It's like you're eating mangoes.,Please cook the mangoes.
+bcl01425,Dilaw an papel ko.,My paper is yellow.,My paper is clear.,My paper is yellow.
+bcl01440,Mabakar kita ning asukar sa palengke.,Let's buy sugar at the market.,I'll get you this sugar in the market.,Let's buy sugar at the market.
+bcl01443,Ikan akong sarong saging.,I have one banana.,Give me some rice.,I have one bananas.
+bcl01450,Mahadlok ako sa ido.,I'm afraid of the dog.,I'm afraid of the eagle.,I'm afraid of the egg.
+bcl01451,Magsayaw kita sa aga.,Let's dance in the morning.,I'll dance with you in the morning.,Let's dance in the morning.
+bcl01454,Ikan akong sampulong saging.,I have ten bananas.,I'll give you some rice.,I have ten bananas.
+bcl01456,Mainit ngunyan.,It's hot now.,It's hot out there.,It's hot now.
+bcl01457,Mabakar kita ning tinapay sa palengke.,Let's buy bread at the market.,I'll take this bread to the market.,Let's buy bread at the market.
+bcl01458,Pula an papel ko.,My paper is red.,My paper is red.,My paper is red.
+bcl01460,Magkanta kita sa hapon.,Let's sing in the afternoon.,I'll sing to you in the afternoon.,Let's sing in the afternoon.
+bcl01467,Maogma ako na makita ka.,I'm glad to see you.,I'd love to see you.,I'm happy to see you.
+bcl01472,Asul an lapis ko.,My pencil is blue.,My pencil is blue.,My pencil is blue.
+bcl01473,Ikan akong sarong lapis.,I have one pencil.,Give me a pencil.,I have one pencil.
+bcl01474,Magsurat kita sa hapon.,Let's write in the afternoon.,I'll write you in the afternoon.,Let's write in the afternoon.
+bcl01477,Ikan akong siyam na kalabaw.,I have nine carabaos.,Give me nine more.,I have nine carabaos.
+bcl01484,Ikan akong walong lapis.,I have eight pencils.,Give me eight pencils.,I have eight pencils.
+bcl01488,Ikan akong limang kalabaw.,I have five carabaos.,Give me five more.,I have five carabaos.
+bcl01492,Ikan akong siyam na baboy.,I have nine pigs.,Give me nine pigs.,I have nine pigs.
+bcl01494,Mag-ampo kita sa aga.,Let's pray in the morning.,I'll pray with you in the morning.,Let's pray in the morning.
+bcl01495,Magsimba kita sa hapon.,Let's go to church in the afternoon.,We're going to church in the afternoon.,Let's go to church in the afternoon.
+bcl01498,Mag-aral kita sa aga.,Let's study in the morning.,I'll study in the morning.,Let's study in the morning.
+bcl01499,Mae na kitang tinapay.,We have no more bread.,I'll give you some bread.,We have no more bread.

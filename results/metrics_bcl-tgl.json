@@ -1,0 +1,29 @@
+{
+  "direction": "bcl-tgl",
+  "n_test": 225,
+  "limited": false,
+  "sacrebleu_version": "2.6.0",
+  "device": "cuda",
+  "zeroshot": {
+    "BLEU": 11.24,
+    "chrF++": 37.49,
+    "TER": 105.35,
+    "exact_match_pct": 4.44,
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+      "chrF++": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "TER": "nrefs:1|case:lc|tok:tercom|norm:no|punct:yes|asian:no|version:2.6.0"
+    }
+  },
+  "finetuned": {
+    "BLEU": 95.34,
+    "chrF++": 97.15,
+    "TER": 3.21,
+    "exact_match_pct": 92.89,
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+      "chrF++": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "TER": "nrefs:1|case:lc|tok:tercom|norm:no|punct:yes|asian:no|version:2.6.0"
+    }
+  }
+}
