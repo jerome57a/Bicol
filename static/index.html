@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bikol Translator</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+  textarea { resize: vertical; min-height: 180px; font-size: 1.15rem; }
+  .out-box { min-height: 180px; font-size: 1.15rem; white-space: pre-wrap; background: var(--bs-tertiary-bg); }
+</style>
+</head>
+<body class="bg-body">
+<div class="container py-4" style="max-width: 1000px">
+  <h1 class="h3 mb-1">Bikol Translator</h1>
+  <p class="text-secondary">Caramoan Bikol to English or Tagalog (NLLB-200 + LoRA).
+    <span id="modeBadge" class="badge text-bg-secondary ms-1">checking model...</span></p>
+
+  <div id="mockWarn" class="alert alert-warning d-none">
+    Demo mode: no trained model is loaded, so output is a placeholder, not a real translation.
+  </div>
+
+  <div class="row g-3">
+    <div class="col-md-6">
+      <select id="srcLang" class="form-select mb-2" aria-label="Source language">
+        <option value="bcl_North">Bikol - Caramoan (bcl_North)</option>
+      </select>
+      <textarea id="src" class="form-control" maxlength="500" placeholder="Type Bikol text..."></textarea>
+      <div class="d-flex justify-content-between mt-1 small text-secondary">
+        <span><span id="count">0</span>/500</span>
+        <button id="clearBtn" class="btn btn-sm btn-link p-0">Clear</button>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <select id="tgtLang" class="form-select mb-2" aria-label="Target language">
+        <option value="eng_Latn">English</option>
+        <option value="tgl_Latn">Tagalog</option>
+      </select>
+      <div id="out" class="form-control out-box" aria-live="polite"></div>
+      <div class="d-flex justify-content-between align-items-center mt-1">
+        <small id="meta" class="text-secondary"></small>
+        <div>
+          <button id="copyBtn" class="btn btn-sm btn-outline-secondary" disabled>Copy</button>
+          <button id="reportBtn" class="btn btn-sm btn-outline-danger" disabled>Report Inaccurate Translation</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-3">
+    <button id="goBtn" class="btn btn-primary px-4">Translate</button>
+    <span class="text-secondary small ms-2">Ctrl + Enter</span>
+  </div>
+  <div id="err" class="alert alert-danger mt-3 d-none"></div>
+</div>
+
+<!-- Feedback modal -->
+<div class="modal fade" id="fbModal" tabindex="-1">
+  <div class="modal-dialog"><div class="modal-content">
+    <div class="modal-header"><h5 class="modal-title">Report inaccurate translation</h5>
+      <button class="btn-close" data-bs-dismiss="modal"></button></div>
+    <div class="modal-body">
+      <label class="form-label">Better translation (optional)</label>
+      <textarea id="fbFix" class="form-control mb-2" style="min-height:80px"></textarea>
+      <label class="form-label">Comment (optional)</label>
+      <input id="fbNote" class="form-control" maxlength="1000">
+      <div id="fbMsg" class="small mt-2"></div>
+    </div>
+    <div class="modal-footer"><button id="fbSend" class="btn btn-danger">Submit</button></div>
+  </div></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+let last = null;   // last successful translation, used for feedback
+
+fetch('api/v1/health').then(r => r.json()).then(h => {
+  const b = $('modeBadge');
+  b.textContent = h.mode;
+  b.className = 'badge ms-1 ' + (h.mode === 'fine-tuned' ? 'text-bg-success' : 'text-bg-warning');
+  if (h.mode === 'mock') $('mockWarn').classList.remove('d-none');
+}).catch(() => { $('modeBadge').textContent = 'server offline'; });
+
+$('src').addEventListener('input', () => $('count').textContent = $('src').value.length);
+$('clearBtn').onclick = () => { $('src').value = ''; $('out').textContent = ''; $('meta').textContent = '';
+  $('count').textContent = 0; $('copyBtn').disabled = $('reportBtn').disabled = true; last = null; };
+$('src').addEventListener('keydown', e => { if (e.ctrlKey && e.key === 'Enter') translate(); });
+$('goBtn').onclick = translate;
+
+async function translate() {
+  const text = $('src').value.trim();
+  $('err').classList.add('d-none');
+  if (!text) return;
+  $('goBtn').disabled = true; $('goBtn').textContent = 'Translating...';
+  try {
+    const body = { source_text: text, source_lang: $('srcLang').value, target_lang: $('tgtLang').value };
+    const r = await fetch('api/v1/translate', { method: 'POST',
+      headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.detail || 'Request failed');
+    $('out').textContent = d.translated_text;
+    $('meta').textContent = d.mode === 'mock' ? `demo mode | ${d.inference_latency_ms} ms`
+      : `confidence ${d.confidence_score} | ${d.inference_latency_ms} ms`;
+    last = { ...body, model_output: d.translated_text, confidence_score: d.confidence_score };
+    $('copyBtn').disabled = $('reportBtn').disabled = false;
+  } catch (e) {
+    $('err').textContent = e.message; $('err').classList.remove('d-none');
+  } finally { $('goBtn').disabled = false; $('goBtn').textContent = 'Translate'; }
+}
+
+$('copyBtn').onclick = async () => {
+  await navigator.clipboard.writeText($('out').textContent);
+  $('copyBtn').textContent = 'Copied!'; setTimeout(() => $('copyBtn').textContent = 'Copy', 1200);
+};
+
+const modal = () => bootstrap.Modal.getOrCreateInstance($('fbModal'));
+$('reportBtn').onclick = () => { $('fbMsg').textContent = ''; modal().show(); };
+$('fbSend').onclick = async () => {
+  if (!last) return;
+  const r = await fetch('api/v1/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ ...last, suggested_correction: $('fbFix').value || null, comment: $('fbNote').value || null }) });
+  const d = await r.json();
+  $('fbMsg').textContent = r.ok ? d.message : (d.detail || 'Failed to send');
+  $('fbMsg').className = 'small mt-2 ' + (r.ok ? 'text-success' : 'text-danger');
+  if (r.ok) { $('fbFix').value = $('fbNote').value = ''; setTimeout(() => modal().hide(), 900); }
+};
+</script>
+</body>
+</html>
