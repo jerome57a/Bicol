@@ -13,7 +13,7 @@
 
 | Language | Mean | Median | Std | Min | Max | P95 |
 |---|---|---|---|---|---|---|
-| Bikol (Caramoan) | 4.6 | 5.0 | 1.04 | 2 | 9 | 7.0 |
+| Bikol (Caramoran) | 4.6 | 5.0 | 1.04 | 2 | 9 | 7.0 |
 | Tagalog | 4.49 | 4.0 | 0.95 | 2 | 8 | 6.0 |
 | English | 4.3 | 4.0 | 1.31 | 2 | 9 | 7.0 |
 
@@ -21,7 +21,7 @@
 
 | Language | Tokens | Types | TTR |
 |---|---|---|---|
-| Bikol (Caramoan) | 6902 | 200 | 0.029 |
+| Bikol (Caramoran) | 6902 | 200 | 0.029 |
 | Tagalog | 6730 | 208 | 0.0309 |
 | English | 6451 | 245 | 0.038 |
 

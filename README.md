@@ -1,6 +1,6 @@
-# Bikol (Caramoan) Neural Machine Translation
+# Bikol (Caramoran) Neural Machine Translation
 
-Low-resource NMT from **Caramoan Bikol** to **English** and **Tagalog**. The project fine-tunes
+Low-resource NMT from **Caramoran Bikol** to **English** and **Tagalog**. The project fine-tunes
 `facebook/nllb-200-distilled-600M` with **LoRA** and serves it through a **FastAPI** service with a
 Bootstrap 5 web interface. CSTRACKC2 Data Mining capstone.
 
@@ -61,7 +61,7 @@ python scripts/error_analysis.py --direction bcl-eng --n 40
 ```json
 { "status": "success", "translated_text": "...", "confidence_score": 0.0, "inference_latency_ms": 0, "mode": "fine-tuned" }
 ```
-- `target_lang`: `eng_Latn` or `tgl_Latn`. `source_lang`: `bcl_North` (the code from the project spec; the data is Caramoan Bikol).
+- `target_lang`: `eng_Latn` or `tgl_Latn`. `source_lang`: `bcl_North` (the code from the project spec; the data is Caramoran Bikol).
 - `confidence_score` is `exp()` of the beam's length-normalised log-probability (the geometric-mean token probability, 0-1).
 - `inference_latency_ms` times generation only. The model is loaded once at startup.
 - `POST /api/v1/feedback` stores a report in SQLite (`feedback.db`); `GET /api/v1/feedback` lists them; `GET /api/v1/health` shows the mode and loaded adapters.
@@ -80,7 +80,7 @@ python scripts/error_analysis.py --direction bcl-eng --n 40
 ## Data
 
 1,500 aligned Bikol / Tagalog / English sentence triples in `data/raw/`. The sentences are **AI-generated
-(synthetic)** from a 277-row seed file and are being checked by a native Caramoan speaker.
+(synthetic)** from a 277-row seed file and are being checked by a native Caramoran speaker.
 See **[SOURCES.md](SOURCES.md)** for provenance, cleaning steps, the leakage-safe split and known limitations.
 The corpus contains no personal information.
 

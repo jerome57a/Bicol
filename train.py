@@ -1,4 +1,4 @@
-"""Phase 2 (Tasks 2.1-2.3): LoRA fine-tuning of NLLB-200-distilled-600M on Caramoan Bikol.
+"""Phase 2 (Tasks 2.1-2.3): LoRA fine-tuning of NLLB-200-distilled-600M on Caramoran Bikol.
 
 Usage (Google Colab, T4 GPU):
     python train.py --direction bcl-eng --smoke     # 2-epoch sanity run on 64 rows (~1 min)

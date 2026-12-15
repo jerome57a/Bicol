@@ -167,7 +167,7 @@ async def lifespan(_app):
     yield
 
 
-app = FastAPI(title="Bikol (Caramoan) NMT API", version="1.0", lifespan=lifespan)
+app = FastAPI(title="Bikol (Caramoran) NMT API", version="1.0", lifespan=lifespan)
 
 
 @app.post("/api/v1/translate")

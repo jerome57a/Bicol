@@ -1,6 +1,6 @@
-"""Phase 1 - Tasks 1.1 / 1.2: load the raw Caramoan Bikol workbooks, clean, normalize, deduplicate.
+"""Phase 1 - Tasks 1.1 / 1.2: load the raw Caramoran Bikol workbooks, clean, normalize, deduplicate.
 
-Input : data/raw/*.xlsx  (Sheet1 columns: BICOL (Caramoan), TAGALOG, ENGLISH; the 'Paalala' notes sheet is skipped)
+Input : data/raw/*.xlsx  (Sheet1 columns: BICOL (Caramoan) or BICOL (Caramoran), TAGALOG, ENGLISH; the 'Paalala' notes sheet is skipped)
 Output: data/processed/corpus_clean.csv / .json
         results/cleaning_log.json   - rows before/after and rows modified for every step (report Table 2.2)
         results/removed_rows.csv    - every dropped row with the reason
@@ -22,7 +22,8 @@ OUT = ROOT / "data" / "processed"
 RES = ROOT / "results"
 NORM_MAP = ROOT / "data" / "normalization_map.json"
 
-COLS = {"BICOL (Caramoan)": "bcl", "TAGALOG": "tgl", "ENGLISH": "eng"}
+# the workbooks label the Bikol column "BICOL (Caramoan)" (sic); the corrected spelling is accepted too
+COLS = {"BICOL (Caramoan)": "bcl", "BICOL (Caramoran)": "bcl", "TAGALOG": "tgl", "ENGLISH": "eng"}
 TEXT_COLS = ("bcl", "tgl", "eng")
 
 # Step 1 patterns: markup, invisible characters and typographic variants that break tokenization
@@ -139,9 +140,9 @@ def main():
     # ---- final columns
     df = df.reset_index(drop=True)
     df.insert(0, "id", [f"bcl{i:05d}" for i in range(len(df))])
-    df.insert(3, "source_lang", "bcl_North")   # API code from the project spec; dialect = Caramoan (see SOURCES.md)
+    df.insert(3, "source_lang", "bcl_North")   # API code from the project spec; dialect = Caramoran (see SOURCES.md)
     df["origin"] = "synthetic_from_seed_277"   # AI-generated from the 277-row seed file - see SOURCES.md
-    df["verified_by_native_speaker"] = False   # set to True per row once a Caramoan speaker has checked it
+    df["verified_by_native_speaker"] = False   # set to True per row once a Caramoran speaker has checked it
 
     df.to_csv(OUT / "corpus_clean.csv", index=False, encoding="utf-8")
     df.to_json(OUT / "corpus_clean.json", orient="records", force_ascii=False, indent=1)

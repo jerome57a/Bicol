@@ -11,27 +11,29 @@ report Section 2.1 / 2.2.
 | `caramoan_500.xlsx` | 500 | **AI-generated (synthetic)**; new topics (colours, numbers, greetings, weather, market, sea, school, church, animals, places) | 2026-11-27 (file date - confirm) | Own data. No third-party text. |
 | **Total** | **1,500** | | | |
 
-Each row is a Caramoan Bikol sentence with a Tagalog and an English translation.
+Each row is a Caramoran Bikol sentence with a Tagalog and an English translation.
 
 **Important, from the workbooks' own notes sheet ("Paalala"):**
 - None of the 1,500 sentences repeat the 277 seed rows or each other (checked on the Bikol column).
 - Some vocabulary (e.g. *kamot, likod, dughan, ngipon, ngunyan, aban aban, marhay na aga, Dios mabalos,
-  mangisda, magsimba*) was taken from **general Bikol** and is **not guaranteed to be exact Caramoan usage**.
-- The sentences must be **checked by a native Caramoan speaker** before they count as formal data. Corrections go
+  mangisda, magsimba*) was taken from **general Bikol** and is **not guaranteed to be exact Caramoran usage**.
+- The sentences must be **checked by a native Caramoran speaker** before they count as formal data. Corrections go
   in column A (Bikol) of the raw workbook; then re-run `scripts/clean_data.py`.
 
 ### Native-speaker verification (fill in)
 
 | Verifier (initials only) | Relationship / role | Date | Rows checked | Rows corrected | Written permission kept? |
 |---|---|---|---|---|---|
-| [initials] | [e.g. Caramoan resident, teacher] | [YYYY-MM-DD] | [n] | [n] | [yes/no] |
+| [initials] | [e.g. Caramoran resident, teacher] | [YYYY-MM-DD] | [n] | [n] | [yes/no] |
 
 After checking, set `verified_by_native_speaker` to `True` for the checked rows (or note the verified range here).
 
 ### Dialect label
-The data is **Caramoan Bikol** (Caramoan peninsula, Camarines Sur). The API uses the code `bcl_North`
-because the project specification defines that code. Confirm with the instructor that Caramoan is an
-accepted variant for this project.
+The data is **Caramoran Bikol**, from Caramoran in northern Catanduanes. It is therefore labelled with the
+project specification's code for the northern variant, `bcl_North` (Northern Catanduanes Bikol).
+The raw workbooks spell the town "Caramoan" in their file names and column header; that is a misspelling
+of Caramoran, kept unchanged so the raw files stay as received. `scripts/clean_data.py` accepts either spelling.
+The published Hugging Face adapters keep their original names (`nllb-bikol-caramoan-*`).
 
 ## 2. Personal information
 No real people are named. The only names are generic placeholder subjects and kinship terms

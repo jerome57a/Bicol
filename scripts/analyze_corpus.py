@@ -25,7 +25,7 @@ from common import tokenize
 
 ROOT = Path(__file__).resolve().parents[1]
 PROC, REP = ROOT / "data" / "processed", ROOT / "results"
-LANGS = {"bcl": "Bikol (Caramoan)", "tgl": "Tagalog", "eng": "English"}
+LANGS = {"bcl": "Bikol (Caramoran)", "tgl": "Tagalog", "eng": "English"}
 
 
 def ttr(tokens):
