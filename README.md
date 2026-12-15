@@ -14,7 +14,7 @@ Bikol text ──► FastAPI  POST /api/v1/translate ──► NLLB-200-600M + L
 
 1. Open `notebooks/Bikol_NMT_Colab.ipynb` in Colab (File → Upload notebook, or open it from GitHub).
 2. Runtime → Change runtime type → **T4 GPU**.
-3. Part 2 already clones https://github.com/jerome57a/Bicol. In Part 7, add a Colab secret `HF_TOKEN` and set `HF_USER`.
+3. Part 2 already clones https://github.com/jerome57a/Bicol. In Part 7, add a Colab secret `HF_TOKEN` (adapters are pushed to huggingface.co/jerome57a).
 4. Run all cells from top to bottom. The notebook installs everything and runs every phase.
 
 Uploading new or corrected sentence data: see Part 3 of the notebook (from Google Drive or from your computer).
