@@ -1,0 +1,127 @@
+{
+  "rows": {
+    "train": 1050,
+    "val": 225,
+    "test": 225,
+    "all": 1500
+  },
+  "sentence_length_words": {
+    "bcl": {
+      "mean": 4.6,
+      "median": 5.0,
+      "std": 1.04,
+      "min": 2,
+      "max": 9,
+      "p95": 7.0
+    },
+    "tgl": {
+      "mean": 4.49,
+      "median": 4.0,
+      "std": 0.95,
+      "min": 2,
+      "max": 8,
+      "p95": 6.0
+    },
+    "eng": {
+      "mean": 4.3,
+      "median": 4.0,
+      "std": 1.31,
+      "min": 2,
+      "max": 9,
+      "p95": 7.0
+    }
+  },
+  "ttr_all": {
+    "bcl": {
+      "tokens": 6902,
+      "types": 200,
+      "ttr": 0.029
+    },
+    "tgl": {
+      "tokens": 6730,
+      "types": 208,
+      "ttr": 0.0309
+    },
+    "eng": {
+      "tokens": 6451,
+      "types": 245,
+      "ttr": 0.038
+    }
+  },
+  "ttr_per_split": {
+    "train": {
+      "bcl": 0.0378,
+      "tgl": 0.0402,
+      "eng": 0.0515
+    },
+    "val": {
+      "bcl": 0.1576,
+      "tgl": 0.1628,
+      "eng": 0.1884
+    },
+    "test": {
+      "bcl": 0.1602,
+      "tgl": 0.1679,
+      "eng": 0.1758
+    }
+  },
+  "vocab_overlap": {
+    "bcl_vs_tgl": {
+      "shared_types": 82,
+      "jaccard": 0.2515,
+      "pct_bcl_types_in_tgl": 41.0
+    },
+    "bcl_vs_eng": {
+      "shared_types": 10,
+      "jaccard": 0.023,
+      "pct_bcl_types_in_eng": 5.0
+    },
+    "tgl_vs_eng": {
+      "shared_types": 9,
+      "jaccard": 0.0203,
+      "pct_tgl_types_in_eng": 4.33
+    }
+  },
+  "bcl_tokens_covered_by_tgl_vocab_pct": 49.2,
+  "reference_comparison": {
+    "reference_name": "Tagalog side of this parallel corpus (no external file found)",
+    "reference_sentences": 1500,
+    "mean_sentence_length": {
+      "bcl": 4.6,
+      "reference": 4.49
+    },
+    "ttr_size_matched_tokens": 6730,
+    "ttr_size_matched": {
+      "bcl": 0.0296,
+      "reference": 0.0309
+    },
+    "pct_bcl_types_in_reference": 41.0,
+    "pct_bcl_tokens_in_reference": 49.2
+  },
+  "oov_vs_train_pct": {
+    "val": {
+      "bcl": 2.31,
+      "tgl": 2.54,
+      "eng": 3.16
+    },
+    "test": {
+      "bcl": 2.0,
+      "tgl": 2.25,
+      "eng": 2.73
+    }
+  },
+  "nllb_tokenizer": {
+    "bcl": {
+      "subwords_per_word": 1.625,
+      "unk_rate_pct": 0.0
+    },
+    "tgl": {
+      "subwords_per_word": 1.585,
+      "unk_rate_pct": 0.0
+    },
+    "eng": {
+      "subwords_per_word": 1.546,
+      "unk_rate_pct": 0.0
+    }
+  }
+}

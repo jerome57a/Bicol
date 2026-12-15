@@ -1,0 +1,16 @@
+# Tested on Google Colab (Python 3.10+/T4 GPU). Colab already has torch; pip keeps its CUDA build.
+torch>=2.1
+transformers>=4.46
+datasets>=2.19
+peft>=0.13
+accelerate>=0.34
+sentencepiece>=0.2
+sacrebleu>=2.4
+evaluate>=0.4
+huggingface_hub>=0.25
+pandas>=2.0
+openpyxl>=3.1
+matplotlib>=3.7
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.5

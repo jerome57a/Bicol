@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "total": 1500,
+  "n_template_groups": 720,
+  "train": {
+    "rows": 1050,
+    "pct": 70.0,
+    "template_groups": 306
+  },
+  "val": {
+    "rows": 225,
+    "pct": 15.0,
+    "template_groups": 207
+  },
+  "test": {
+    "rows": 225,
+    "pct": 15.0,
+    "template_groups": 207
+  }
+}

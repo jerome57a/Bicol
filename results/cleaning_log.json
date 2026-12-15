@@ -1,0 +1,64 @@
+{
+  "raw_rows": 1500,
+  "raw_rows_per_file": {
+    "caramoan_1000.xlsx": 1000,
+    "caramoan_500.xlsx": 500
+  },
+  "steps": [
+    {
+      "step": "1_strip_html_special_chars",
+      "rows_before": 1500,
+      "rows_after": 1500,
+      "rows_modified": 0
+    },
+    {
+      "step": "2_standardize_diacritics_nfc",
+      "rows_before": 1500,
+      "rows_after": 1500,
+      "rows_modified": 0
+    },
+    {
+      "step": "3_standardize_spelling_variants",
+      "rows_before": 1500,
+      "rows_after": 1500,
+      "rows_modified": 0
+    },
+    {
+      "step": "4a_empty_field",
+      "rows_before": 1500,
+      "rows_after": 1500,
+      "rows_removed": 0
+    },
+    {
+      "step": "4b_too_long",
+      "rows_before": 1500,
+      "rows_after": 1500,
+      "rows_removed": 0
+    },
+    {
+      "step": "4c_length_ratio_misaligned",
+      "rows_before": 1500,
+      "rows_after": 1500,
+      "rows_removed": 0
+    },
+    {
+      "step": "5_remove_duplicates_bcl",
+      "rows_before": 1500,
+      "rows_after": 1500,
+      "rows_removed": 0
+    },
+    {
+      "step": "5_remove_duplicates_tgl",
+      "rows_before": 1500,
+      "rows_after": 1500,
+      "rows_removed": 0
+    },
+    {
+      "step": "5_remove_duplicates_eng",
+      "rows_before": 1500,
+      "rows_after": 1500,
+      "rows_removed": 0
+    }
+  ],
+  "clean_rows": 1500
+}

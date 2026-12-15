@@ -1,0 +1,226 @@
+id,split,source_file,source_row,source_lang,bcl,tgl,eng,origin,verified_by_native_speaker,template_group
+bcl00000,test,caramoan_1000.xlsx,2,bcl_North,Ikan sugok si Lolo.,May itlog si Lolo.,Grandpa has eggs.,synthetic_from_seed_277,False,ikan sugok si <N>
+bcl00004,test,caramoan_1000.xlsx,6,bcl_North,Mabakar ako ning butong.,Bibili ako ng buko.,I'm going to buy young coconuts.,synthetic_from_seed_277,False,mabakar ako ning butong
+bcl00038,test,caramoan_1000.xlsx,40,bcl_North,Mabakar si Lola ning lubod.,Bibili si Lola ng tali.,Grandma will buy a rope.,synthetic_from_seed_277,False,mabakar si <N> ning lubod
+bcl00076,test,caramoan_1000.xlsx,78,bcl_North,Ikan sugok si Kuya.,May itlog si Kuya.,Kuya has eggs.,synthetic_from_seed_277,False,ikan sugok si <N>
+bcl00077,test,caramoan_1000.xlsx,79,bcl_North,Bitbiton mo daw an kuwarta.,Pakidala nga ang pera.,Please carry the money.,synthetic_from_seed_277,False,bitbiton mo daw an kuwarta
+bcl00081,test,caramoan_1000.xlsx,83,bcl_North,Ikan lubod si Maria.,May tali si Maria.,Maria has a rope.,synthetic_from_seed_277,False,ikan lubod si <N>
+bcl00088,test,caramoan_1000.xlsx,90,bcl_North,Makaon kita ta malipot.,Kakain tayo dahil malamig.,Let's eat because it's cold.,synthetic_from_seed_277,False,makaon kita ta malipot
+bcl00098,test,caramoan_1000.xlsx,100,bcl_North,Magrakat kita aban aban.,Maglakad tayo mamaya.,Let's walk later.,synthetic_from_seed_277,False,magrakat kita aban aban
+bcl00100,test,caramoan_1000.xlsx,102,bcl_North,Gusto ni Maria ning lobe.,Gusto ni Maria ng niyog.,Maria wants coconuts.,synthetic_from_seed_277,False,gusto ni <N> ning lobe
+bcl00159,test,caramoan_1000.xlsx,161,bcl_North,Mahapdos an kamot ko.,Masakit ang kamay ko.,My hand hurts.,synthetic_from_seed_277,False,mahapdos an kamot ko
+bcl00160,test,caramoan_1000.xlsx,162,bcl_North,Ikan lubod si Lola.,May tali si Lola.,Grandma has a rope.,synthetic_from_seed_277,False,ikan lubod si <N>
+bcl00168,test,caramoan_1000.xlsx,170,bcl_North,Ikan kamo hotdog?,Meron ba kayong hotdog?,Do you have hotdogs?,synthetic_from_seed_277,False,ikan kamo hotdog
+bcl00194,test,caramoan_1000.xlsx,196,bcl_North,Dakol lobe sa bukid.,Maraming niyog sa bukid.,There are many coconuts at the field.,synthetic_from_seed_277,False,dakol lobe sa bukid
+bcl00201,test,caramoan_1000.xlsx,203,bcl_North,Dakol haras sa bukid.,Maraming ahas sa bukid.,There are many snakes at the field.,synthetic_from_seed_277,False,dakol haras sa bukid
+bcl00209,test,caramoan_1000.xlsx,211,bcl_North,Gusto ni Juan ning bulaklak.,Gusto ni Juan ng bulaklak.,Juan wants flowers.,synthetic_from_seed_277,False,gusto ni <N> ning bulaklak
+bcl00211,test,caramoan_1000.xlsx,213,bcl_North,Dakol kurasmag sa tindahan.,Maraming pusa sa tindahan.,There are many cats at the store.,synthetic_from_seed_277,False,dakol kurasmag sa tindahan
+bcl00215,test,caramoan_1000.xlsx,217,bcl_North,Bitbiton mo daw an bulaklak.,Pakidala nga ang bulaklak.,Please carry the flower.,synthetic_from_seed_277,False,bitbiton mo daw an bulaklak
+bcl00238,test,caramoan_1000.xlsx,240,bcl_North,Makarigos kita ta mainit.,Maliligo tayo dahil mainit.,Let's take a bath because it's hot.,synthetic_from_seed_277,False,makarigos kita ta mainit
+bcl00245,test,caramoan_1000.xlsx,247,bcl_North,Ikan lubod si Juan.,May tali si Juan.,Juan has a rope.,synthetic_from_seed_277,False,ikan lubod si <N>
+bcl00263,test,caramoan_1000.xlsx,265,bcl_North,Kuhaon mo daw an tsinelas.,Pakikuha nga ang tsinelas.,Please get the slippers.,synthetic_from_seed_277,False,kuhaon mo daw an tsinelas
+bcl00264,test,caramoan_1000.xlsx,266,bcl_North,Sain an lobe ko?,Nasaan ang niyog ko?,Where is my coconut?,synthetic_from_seed_277,False,sain an lobe ko
+bcl00268,test,caramoan_1000.xlsx,270,bcl_North,Mauli kita aban aban.,Umuwi tayo mamaya.,Let's go home later.,synthetic_from_seed_277,False,mauli kita aban aban
+bcl00282,test,caramoan_1000.xlsx,284,bcl_North,Sain an butong ko?,Nasaan ang buko ko?,Where is my young coconut?,synthetic_from_seed_277,False,sain an butong ko
+bcl00285,test,caramoan_1000.xlsx,287,bcl_North,Mae lubod si Nanay.,Walang tali si Nanay.,Mom has no rope.,synthetic_from_seed_277,False,mae lubod si <N>
+bcl00311,test,caramoan_1000.xlsx,313,bcl_North,Magrakat kita ta mauran.,Maglakad tayo dahil uulan.,Let's walk because it's going to rain.,synthetic_from_seed_277,False,magrakat kita ta mauran
+bcl00314,test,caramoan_1000.xlsx,316,bcl_North,Ibitay mo daw an samhod.,Pakisabit nga ang walis tambo.,Please hang up the broom.,synthetic_from_seed_277,False,ibitay mo daw an samhod
+bcl00328,test,caramoan_1000.xlsx,330,bcl_North,Gusto ni Tatay ning butong.,Gusto ni Tatay ng buko.,Dad wants young coconuts.,synthetic_from_seed_277,False,gusto ni <N> ning butong
+bcl00333,test,caramoan_1000.xlsx,335,bcl_North,Mae bado si Tita.,Walang damit si Tita.,Auntie has no clothes.,synthetic_from_seed_277,False,mae bado si <N>
+bcl00354,test,caramoan_1000.xlsx,356,bcl_North,Ikan kamo lubod?,Meron ba kayong tali?,Do you have a rope?,synthetic_from_seed_277,False,ikan kamo lubod
+bcl00358,test,caramoan_1000.xlsx,360,bcl_North,Mae bulaklak si Maria.,Walang bulaklak si Maria.,Maria has no flowers.,synthetic_from_seed_277,False,mae bulaklak si <N>
+bcl00359,test,caramoan_1000.xlsx,361,bcl_North,Gusto ni Ate ning bulaklak.,Gusto ni Ate ng bulaklak.,Ate wants flowers.,synthetic_from_seed_277,False,gusto ni <N> ning bulaklak
+bcl00362,test,caramoan_1000.xlsx,364,bcl_North,Banlihan mo daw an cellphone.,Palitan mo nga ang cellphone.,Please replace the cellphone.,synthetic_from_seed_277,False,banlihan mo daw an cellphone
+bcl00374,test,caramoan_1000.xlsx,376,bcl_North,Sain an tubig ko?,Nasaan ang tubig ko?,Where is my water?,synthetic_from_seed_277,False,sain an tubig ko
+bcl00377,test,caramoan_1000.xlsx,379,bcl_North,Dakol lobe sa baybayon.,Maraming niyog sa dalampasigan.,There are many coconuts at the beach.,synthetic_from_seed_277,False,dakol lobe sa baybayon
+bcl00393,test,caramoan_1000.xlsx,395,bcl_North,Ini an bado ni Ana.,Ito ang damit ni Ana.,These are Ana's clothes.,synthetic_from_seed_277,False,ini an bado ni <N>
+bcl00399,test,caramoan_1000.xlsx,401,bcl_North,Masiram an tubig.,Masarap ang tubig.,The water is delicious.,synthetic_from_seed_277,False,masiram an tubig
+bcl00407,test,caramoan_1000.xlsx,409,bcl_North,Mabakar ako ning tubig.,Bibili ako ng tubig.,I'm going to buy water.,synthetic_from_seed_277,False,mabakar ako ning tubig
+bcl00408,test,caramoan_1000.xlsx,410,bcl_North,Gusto ko ning sugok.,Gusto ko ng itlog.,I want eggs.,synthetic_from_seed_277,False,gusto ko ning sugok
+bcl00417,test,caramoan_1000.xlsx,419,bcl_North,Mahali kita ta malipot.,Umalis tayo dahil malamig.,Let's leave because it's cold.,synthetic_from_seed_277,False,mahali kita ta malipot
+bcl00431,test,caramoan_1000.xlsx,433,bcl_North,Mae bulaklak si Tito.,Walang bulaklak si Tito.,Uncle has no flowers.,synthetic_from_seed_277,False,mae bulaklak si <N>
+bcl00449,test,caramoan_1000.xlsx,451,bcl_North,Mamila ining kuwarta?,Magkano itong pera?,How much is this money?,synthetic_from_seed_277,False,mamila ining kuwarta
+bcl00453,test,caramoan_1000.xlsx,455,bcl_North,Mae bado si Ana.,Walang damit si Ana.,Ana has no clothes.,synthetic_from_seed_277,False,mae bado si <N>
+bcl00501,test,caramoan_1000.xlsx,503,bcl_North,Marhay an bukid.,Maganda ang bukid.,The field is nice.,synthetic_from_seed_277,False,marhay an bukid
+bcl00506,test,caramoan_1000.xlsx,508,bcl_North,Dakol kurasmag sa baybayon.,Maraming pusa sa dalampasigan.,There are many cats at the beach.,synthetic_from_seed_277,False,dakol kurasmag sa baybayon
+bcl00515,test,caramoan_1000.xlsx,517,bcl_North,Mae bado si Tito.,Walang damit si Tito.,Uncle has no clothes.,synthetic_from_seed_277,False,mae bado si <N>
+bcl00521,test,caramoan_1000.xlsx,523,bcl_North,Dakol bulaklak sa bukid.,Maraming bulaklak sa bukid.,There are many flowers at the field.,synthetic_from_seed_277,False,dakol bulaklak sa bukid
+bcl00528,test,caramoan_1000.xlsx,530,bcl_North,Mae bulaklak si Ate.,Walang bulaklak si Ate.,Ate has no flowers.,synthetic_from_seed_277,False,mae bulaklak si <N>
+bcl00536,test,caramoan_1000.xlsx,538,bcl_North,Ini an bado ni Juan.,Ito ang damit ni Juan.,These are Juan's clothes.,synthetic_from_seed_277,False,ini an bado ni <N>
+bcl00544,test,caramoan_1000.xlsx,546,bcl_North,Dakol haras sa harong.,Maraming ahas sa bahay.,There are many snakes at the house.,synthetic_from_seed_277,False,dakol haras sa harong
+bcl00552,test,caramoan_1000.xlsx,554,bcl_North,Gusto ni Pedro ning lobe.,Gusto ni Pedro ng niyog.,Pedro wants coconuts.,synthetic_from_seed_277,False,gusto ni <N> ning lobe
+bcl00577,test,caramoan_1000.xlsx,579,bcl_North,Makaon kita ta mauran.,Kakain tayo dahil uulan.,Let's eat because it's going to rain.,synthetic_from_seed_277,False,makaon kita ta mauran
+bcl00578,test,caramoan_1000.xlsx,580,bcl_North,Mae lubod si Ate.,Walang tali si Ate.,Ate has no rope.,synthetic_from_seed_277,False,mae lubod si <N>
+bcl00595,test,caramoan_1000.xlsx,597,bcl_North,Kuhaon mo daw an cellphone.,Pakikuha nga ang cellphone.,Please get the cellphone.,synthetic_from_seed_277,False,kuhaon mo daw an cellphone
+bcl00599,test,caramoan_1000.xlsx,601,bcl_North,Dakol kurasmag sa bukid.,Maraming pusa sa bukid.,There are many cats at the field.,synthetic_from_seed_277,False,dakol kurasmag sa bukid
+bcl00621,test,caramoan_1000.xlsx,623,bcl_North,Bitbiton mo daw an butong.,Pakidala nga ang buko.,Please carry the young coconut.,synthetic_from_seed_277,False,bitbiton mo daw an butong
+bcl00623,test,caramoan_1000.xlsx,625,bcl_North,Makaturog kita ta pagar na kita.,Matulog tayo dahil pagod na tayo.,Let's sleep because we're tired.,synthetic_from_seed_277,False,makaturog kita ta pagar na kita
+bcl00635,test,caramoan_1000.xlsx,637,bcl_North,Ikan sugok si Tatay.,May itlog si Tatay.,Dad has eggs.,synthetic_from_seed_277,False,ikan sugok si <N>
+bcl00637,test,caramoan_1000.xlsx,639,bcl_North,Mag untad kita ta mauran.,Umupo tayo dahil uulan.,Let's sit down because it's going to rain.,synthetic_from_seed_277,False,mag untad kita ta mauran
+bcl00639,test,caramoan_1000.xlsx,641,bcl_North,Mamila ining lobe?,Magkano itong niyog?,How much is this coconut?,synthetic_from_seed_277,False,mamila ining lobe
+bcl00646,test,caramoan_1000.xlsx,648,bcl_North,Mabakar si Pedro ning lubod.,Bibili si Pedro ng tali.,Pedro will buy a rope.,synthetic_from_seed_277,False,mabakar si <N> ning lubod
+bcl00647,test,caramoan_1000.xlsx,649,bcl_North,Gusto ni Juan ning butong.,Gusto ni Juan ng buko.,Juan wants young coconuts.,synthetic_from_seed_277,False,gusto ni <N> ning butong
+bcl00659,test,caramoan_1000.xlsx,661,bcl_North,Marhay an harong.,Maganda ang bahay.,The house is nice.,synthetic_from_seed_277,False,marhay an harong
+bcl00680,test,caramoan_1000.xlsx,682,bcl_North,Mag inom kita ning tubig ta pagar na kita.,Uminom tayo ng tubig dahil pagod na tayo.,Let's drink water because we're tired.,synthetic_from_seed_277,False,mag inom kita ning tubig ta pagar na kita
+bcl00692,test,caramoan_1000.xlsx,694,bcl_North,Gusto ni Ate ning butong.,Gusto ni Ate ng buko.,Ate wants young coconuts.,synthetic_from_seed_277,False,gusto ni <N> ning butong
+bcl00697,test,caramoan_1000.xlsx,699,bcl_North,Mahali kita aban aban.,Umalis tayo mamaya.,Let's leave later.,synthetic_from_seed_277,False,mahali kita aban aban
+bcl00704,test,caramoan_1000.xlsx,706,bcl_North,Magloog kita aban aban.,Pumasok tayo mamaya.,Let's go in later.,synthetic_from_seed_277,False,magloog kita aban aban
+bcl00729,test,caramoan_1000.xlsx,731,bcl_North,Magdaragan kita ta malipot.,Tumakbo tayo dahil malamig.,Let's run because it's cold.,synthetic_from_seed_277,False,magdaragan kita ta malipot
+bcl00738,test,caramoan_1000.xlsx,740,bcl_North,Mag untad kita ta mainit.,Umupo tayo dahil mainit.,Let's sit down because it's hot.,synthetic_from_seed_277,False,mag untad kita ta mainit
+bcl00747,test,caramoan_1000.xlsx,749,bcl_North,Banlihan mo daw an lubod.,Palitan mo nga ang tali.,Please replace the rope.,synthetic_from_seed_277,False,banlihan mo daw an lubod
+bcl00757,test,caramoan_1000.xlsx,759,bcl_North,Mauli kita ta mauran.,Umuwi tayo dahil uulan.,Let's go home because it's going to rain.,synthetic_from_seed_277,False,mauli kita ta mauran
+bcl00764,test,caramoan_1000.xlsx,766,bcl_North,Bitbiton mo daw an sira.,Pakidala nga ang ulam.,Please carry the food.,synthetic_from_seed_277,False,bitbiton mo daw an sira
+bcl00801,test,caramoan_1000.xlsx,803,bcl_North,Dakol bulaklak sa harong.,Maraming bulaklak sa bahay.,There are many flowers at the house.,synthetic_from_seed_277,False,dakol bulaklak sa harong
+bcl00818,test,caramoan_1000.xlsx,820,bcl_North,Gusto ko ning tubig.,Gusto ko ng tubig.,I want water.,synthetic_from_seed_277,False,gusto ko ning tubig
+bcl00835,test,caramoan_1000.xlsx,837,bcl_North,Mag untad kita ngunyan.,Umupo tayo ngayon.,Let's sit down now.,synthetic_from_seed_277,False,mag untad kita ngunyan
+bcl00841,test,caramoan_1000.xlsx,843,bcl_North,Gusto ko ning bado.,Gusto ko ng damit.,I want clothes.,synthetic_from_seed_277,False,gusto ko ning bado
+bcl00851,test,caramoan_1000.xlsx,853,bcl_North,Bitbiton mo daw an sugok.,Pakidala nga ang itlog.,Please carry the egg.,synthetic_from_seed_277,False,bitbiton mo daw an sugok
+bcl00879,test,caramoan_1000.xlsx,881,bcl_North,Gusto ko ning sira.,Gusto ko ng ulam.,I want food.,synthetic_from_seed_277,False,gusto ko ning sira
+bcl00881,test,caramoan_1000.xlsx,883,bcl_North,Mabakar ako ning sira.,Bibili ako ng ulam.,I'm going to buy food.,synthetic_from_seed_277,False,mabakar ako ning sira
+bcl00882,test,caramoan_1000.xlsx,884,bcl_North,Mamila ining tubig?,Magkano itong tubig?,How much is this water?,synthetic_from_seed_277,False,mamila ining tubig
+bcl00888,test,caramoan_1000.xlsx,890,bcl_North,Gusto ni Lolo ning bulaklak.,Gusto ni Lolo ng bulaklak.,Grandpa wants flowers.,synthetic_from_seed_277,False,gusto ni <N> ning bulaklak
+bcl00892,test,caramoan_1000.xlsx,894,bcl_North,Mabakar si Tito ning lubod.,Bibili si Tito ng tali.,Uncle will buy a rope.,synthetic_from_seed_277,False,mabakar si <N> ning lubod
+bcl00893,test,caramoan_1000.xlsx,895,bcl_North,Ikan kamo bado?,Meron ba kayong damit?,Do you have clothes?,synthetic_from_seed_277,False,ikan kamo bado
+bcl00901,test,caramoan_1000.xlsx,903,bcl_North,Magrakat kita ngunyan.,Maglakad tayo ngayon.,Let's walk now.,synthetic_from_seed_277,False,magrakat kita ngunyan
+bcl00903,test,caramoan_1000.xlsx,905,bcl_North,Masiram an lobe.,Masarap ang niyog.,The coconut is delicious.,synthetic_from_seed_277,False,masiram an lobe
+bcl00910,test,caramoan_1000.xlsx,912,bcl_North,Magdaragan kita aban aban.,Tumakbo tayo mamaya.,Let's run later.,synthetic_from_seed_277,False,magdaragan kita aban aban
+bcl00917,test,caramoan_1000.xlsx,919,bcl_North,Ikan kamo sugok?,Meron ba kayong itlog?,Do you have eggs?,synthetic_from_seed_277,False,ikan kamo sugok
+bcl00921,test,caramoan_1000.xlsx,923,bcl_North,Mahapdos an tuhod ko.,Masakit ang tuhod ko.,My knee hurts.,synthetic_from_seed_277,False,mahapdos an tuhod ko
+bcl00923,test,caramoan_1000.xlsx,925,bcl_North,Mabakar ako ning samhod.,Bibili ako ng walis tambo.,I'm going to buy a broom.,synthetic_from_seed_277,False,mabakar ako ning samhod
+bcl00929,test,caramoan_1000.xlsx,931,bcl_North,Magdaragan kita ta mainit.,Tumakbo tayo dahil mainit.,Let's run because it's hot.,synthetic_from_seed_277,False,magdaragan kita ta mainit
+bcl00941,test,caramoan_1000.xlsx,943,bcl_North,Gusto ni Ana ning butong.,Gusto ni Ana ng buko.,Ana wants young coconuts.,synthetic_from_seed_277,False,gusto ni <N> ning butong
+bcl00963,test,caramoan_1000.xlsx,965,bcl_North,Mamila ining bado?,Magkano itong damit?,How much are these clothes?,synthetic_from_seed_277,False,mamila ining bado
+bcl00978,test,caramoan_1000.xlsx,980,bcl_North,Magloog kita ta malipot.,Pumasok tayo dahil malamig.,Let's go in because it's cold.,synthetic_from_seed_277,False,magloog kita ta malipot
+bcl00986,test,caramoan_1000.xlsx,988,bcl_North,Sain an sugok ko?,Nasaan ang itlog ko?,Where is my egg?,synthetic_from_seed_277,False,sain an sugok ko
+bcl01001,test,caramoan_500.xlsx,3,bcl_North,Bakaron mo daw ako ning manok.,Pakibilhan mo nga ako ng manok.,Please buy me some chicken.,synthetic_from_seed_277,False,bakaron mo daw ako ning manok
+bcl01003,test,caramoan_500.xlsx,5,bcl_North,Itom an bulaklak ko.,Itim ang bulaklak ko.,My flower is black.,synthetic_from_seed_277,False,itom an bulaklak ko
+bcl01005,test,caramoan_500.xlsx,7,bcl_North,Ikan akong sampulong bangka.,May sampung bangka ako.,I have ten boats.,synthetic_from_seed_277,False,ikan akong sampulong bangka
+bcl01007,test,caramoan_500.xlsx,9,bcl_North,Mae na kitang asukar.,Wala na tayong asukal.,We have no more sugar.,synthetic_from_seed_277,False,mae na kitang asukar
+bcl01014,test,caramoan_500.xlsx,16,bcl_North,Sain an kurasmag?,Nasaan ang pusa?,Where is the cat?,synthetic_from_seed_277,False,sain an kurasmag
+bcl01016,test,caramoan_500.xlsx,18,bcl_North,Marhay man ako.,Mabuti naman ako.,I'm fine.,synthetic_from_seed_277,False,marhay man ako
+bcl01018,test,caramoan_500.xlsx,20,bcl_North,Magsurat kita sa aga.,Magsulat tayo sa umaga.,Let's write in the morning.,synthetic_from_seed_277,False,magsurat kita sa aga
+bcl01019,test,caramoan_500.xlsx,21,bcl_North,Bakaron mo daw ako ning baboy.,Pakibilhan mo nga ako ng baboy.,Please buy me some pork.,synthetic_from_seed_277,False,bakaron mo daw ako ning baboy
+bcl01026,test,caramoan_500.xlsx,28,bcl_North,Ikan akong tulong baboy.,May tatlong baboy ako.,I have three pigs.,synthetic_from_seed_277,False,ikan akong tulong baboy
+bcl01038,test,caramoan_500.xlsx,40,bcl_North,Ikan akong tulong saging.,May tatlong saging ako.,I have three bananas.,synthetic_from_seed_277,False,ikan akong tulong saging
+bcl01039,test,caramoan_500.xlsx,41,bcl_North,Ikan akong tulong bulaklak.,May tatlong bulaklak ako.,I have three flowers.,synthetic_from_seed_277,False,ikan akong tulong bulaklak
+bcl01043,test,caramoan_500.xlsx,45,bcl_North,Harani na an baybayon.,Malapit na ang dalampasigan.,The beach is near now.,synthetic_from_seed_277,False,harani na an baybayon
+bcl01045,test,caramoan_500.xlsx,47,bcl_North,Masiram an kape digdi.,Masarap ang kape dito.,The coffee here is delicious.,synthetic_from_seed_277,False,masiram an kape digdi
+bcl01046,test,caramoan_500.xlsx,48,bcl_North,Mangisda kita sa banggi.,Mangingisda tayo sa gabi.,Let's go fishing at night.,synthetic_from_seed_277,False,mangisda kita sa banggi
+bcl01049,test,caramoan_500.xlsx,51,bcl_North,Magbasa kita ning libro aban aban.,Magbasa tayo ng libro mamaya.,Let's read a book later.,synthetic_from_seed_277,False,magbasa kita ning libro aban aban
+bcl01052,test,caramoan_500.xlsx,54,bcl_North,Asul an bulaklak ko.,Asul ang bulaklak ko.,My flower is blue.,synthetic_from_seed_277,False,asul an bulaklak ko
+bcl01053,test,caramoan_500.xlsx,55,bcl_North,Maduman ka ba sa dagat?,Pupunta ka ba sa dagat?,Are you going to the sea?,synthetic_from_seed_277,False,maduman ka ba sa dagat
+bcl01055,test,caramoan_500.xlsx,57,bcl_North,Ikan akong sarong ido.,May isang aso ako.,I have one dog.,synthetic_from_seed_277,False,ikan akong sarong ido
+bcl01060,test,caramoan_500.xlsx,62,bcl_North,Ikan akong anom na bulaklak.,May anim na bulaklak ako.,I have six flowers.,synthetic_from_seed_277,False,ikan akong anom na bulaklak
+bcl01062,test,caramoan_500.xlsx,64,bcl_North,Ikan akong apat na bangka.,May apat na bangka ako.,I have four boats.,synthetic_from_seed_277,False,ikan akong apat na bangka
+bcl01065,test,caramoan_500.xlsx,67,bcl_North,Nagdadaragan an kalabaw.,Tumatakbo ang kalabaw.,The carabao is running.,synthetic_from_seed_277,False,nagdadaragan an kalabaw
+bcl01067,test,caramoan_500.xlsx,69,bcl_North,Magbasa kita ning libro sa hapon.,Magbasa tayo ng libro sa hapon.,Let's read a book in the afternoon.,synthetic_from_seed_277,False,magbasa kita ning libro sa hapon
+bcl01071,test,caramoan_500.xlsx,73,bcl_North,Mae na kitang baboy.,Wala na tayong baboy.,We have no more pork.,synthetic_from_seed_277,False,mae na kitang baboy
+bcl01073,test,caramoan_500.xlsx,75,bcl_North,Pula an bangka ko.,Pula ang bangka ko.,My boat is red.,synthetic_from_seed_277,False,pula an bangka ko
+bcl01076,test,caramoan_500.xlsx,78,bcl_North,Ikan akong sarong kurasmag.,May isang pusa ako.,I have one cat.,synthetic_from_seed_277,False,ikan akong sarong kurasmag
+bcl01099,test,caramoan_500.xlsx,101,bcl_North,Ikan akong sampulong ido.,May sampung aso ako.,I have ten dogs.,synthetic_from_seed_277,False,ikan akong sampulong ido
+bcl01106,test,caramoan_500.xlsx,108,bcl_North,Nagkakakan an ido.,Kumakain ang aso.,The dog is eating.,synthetic_from_seed_277,False,nagkakakan an ido
+bcl01109,test,caramoan_500.xlsx,111,bcl_North,Dakol an isda sa dagat.,Maraming isda sa dagat.,There are many fish in the sea.,synthetic_from_seed_277,False,dakol an isda sa dagat
+bcl01111,test,caramoan_500.xlsx,113,bcl_North,Ikan akong anom na baboy.,May anim na baboy ako.,I have six pigs.,synthetic_from_seed_277,False,ikan akong anom na baboy
+bcl01113,test,caramoan_500.xlsx,115,bcl_North,Ikan akong walong bulaklak.,May walong bulaklak ako.,I have eight flowers.,synthetic_from_seed_277,False,ikan akong walong bulaklak
+bcl01114,test,caramoan_500.xlsx,116,bcl_North,Mabakar kita ning mantika sa palengke.,Bibili tayo ng mantika sa palengke.,Let's buy cooking oil at the market.,synthetic_from_seed_277,False,mabakar kita ning mantika sa palengke
+bcl01115,test,caramoan_500.xlsx,117,bcl_North,Bakaron mo daw ako ning gatas.,Pakibilhan mo nga ako ng gatas.,Please buy me some milk.,synthetic_from_seed_277,False,bakaron mo daw ako ning gatas
+bcl01118,test,caramoan_500.xlsx,120,bcl_North,Ikan akong apat na kalabaw.,May apat na kalabaw ako.,I have four carabaos.,synthetic_from_seed_277,False,ikan akong apat na kalabaw
+bcl01122,test,caramoan_500.xlsx,124,bcl_North,Maglaro kita ngunyan.,Maglaro tayo ngayon.,Let's play now.,synthetic_from_seed_277,False,maglaro kita ngunyan
+bcl01124,test,caramoan_500.xlsx,126,bcl_North,Ikan akong duwang bulaklak.,May dalawang bulaklak ako.,I have two flowers.,synthetic_from_seed_277,False,ikan akong duwang bulaklak
+bcl01130,test,caramoan_500.xlsx,132,bcl_North,Asul an bado ko.,Asul ang damit ko.,My clothes are blue.,synthetic_from_seed_277,False,asul an bado ko
+bcl01146,test,caramoan_500.xlsx,148,bcl_North,Magsayaw kita sa banggi.,Sumayaw tayo sa gabi.,Let's dance at night.,synthetic_from_seed_277,False,magsayaw kita sa banggi
+bcl01147,test,caramoan_500.xlsx,149,bcl_North,Magkanta kita sa banggi.,Kumanta tayo sa gabi.,Let's sing at night.,synthetic_from_seed_277,False,magkanta kita sa banggi
+bcl01148,test,caramoan_500.xlsx,150,bcl_North,Berde an bulaklak ko.,Berde ang bulaklak ko.,My flower is green.,synthetic_from_seed_277,False,berde an bulaklak ko
+bcl01149,test,caramoan_500.xlsx,151,bcl_North,Magkanta kita sa aga.,Kumanta tayo sa umaga.,Let's sing in the morning.,synthetic_from_seed_277,False,magkanta kita sa aga
+bcl01154,test,caramoan_500.xlsx,156,bcl_North,Ibalik mo daw an samhod.,Ibalik mo nga ang walis tambo.,Please return the broom.,synthetic_from_seed_277,False,ibalik mo daw an samhod
+bcl01155,test,caramoan_500.xlsx,157,bcl_North,Mainit aban aban.,Mainit mamaya.,It's hot later.,synthetic_from_seed_277,False,mainit aban aban
+bcl01156,test,caramoan_500.xlsx,158,bcl_North,Lutuon mo daw an isda.,Lutuin mo nga ang isda.,Please cook the fish.,synthetic_from_seed_277,False,lutuon mo daw an isda
+bcl01158,test,caramoan_500.xlsx,160,bcl_North,Itom an lapis ko.,Itim ang lapis ko.,My pencil is black.,synthetic_from_seed_277,False,itom an lapis ko
+bcl01169,test,caramoan_500.xlsx,171,bcl_North,Maduman ka ba sa ilog?,Pupunta ka ba sa ilog?,Are you going to the river?,synthetic_from_seed_277,False,maduman ka ba sa ilog
+bcl01174,test,caramoan_500.xlsx,176,bcl_North,Mae na kitang saging.,Wala na tayong saging.,We have no more bananas.,synthetic_from_seed_277,False,mae na kitang saging
+bcl01179,test,caramoan_500.xlsx,181,bcl_North,Mae na kitang isda.,Wala na tayong isda.,We have no more fish.,synthetic_from_seed_277,False,mae na kitang isda
+bcl01181,test,caramoan_500.xlsx,183,bcl_North,Magsayaw kita aban aban.,Sumayaw tayo mamaya.,Let's dance later.,synthetic_from_seed_277,False,magsayaw kita aban aban
+bcl01187,test,caramoan_500.xlsx,189,bcl_North,Pula an tsinelas ko.,Pula ang tsinelas ko.,My slippers are red.,synthetic_from_seed_277,False,pula an tsinelas ko
+bcl01188,test,caramoan_500.xlsx,190,bcl_North,Harayo pa an eskuwela?,Malayo pa ba ang paaralan?,Is the school still far?,synthetic_from_seed_277,False,harayo pa an eskuwela
+bcl01191,test,caramoan_500.xlsx,193,bcl_North,Ikan akong limang bangka.,May limang bangka ako.,I have five boats.,synthetic_from_seed_277,False,ikan akong limang bangka
+bcl01192,test,caramoan_500.xlsx,194,bcl_North,Berde an tsinelas ko.,Berde ang tsinelas ko.,My slippers are green.,synthetic_from_seed_277,False,berde an tsinelas ko
+bcl01199,test,caramoan_500.xlsx,201,bcl_North,Ikan akong duwang lapis.,May dalawang lapis ako.,I have two pencils.,synthetic_from_seed_277,False,ikan akong duwang lapis
+bcl01201,test,caramoan_500.xlsx,203,bcl_North,Ikan akong sampulong libro.,May sampung libro ako.,I have ten books.,synthetic_from_seed_277,False,ikan akong sampulong libro
+bcl01205,test,caramoan_500.xlsx,207,bcl_North,Ikan akong sarong bangka.,May isang bangka ako.,I have one boat.,synthetic_from_seed_277,False,ikan akong sarong bangka
+bcl01208,test,caramoan_500.xlsx,210,bcl_North,Ikan akong walong baboy.,May walong baboy ako.,I have eight pigs.,synthetic_from_seed_277,False,ikan akong walong baboy
+bcl01213,test,caramoan_500.xlsx,215,bcl_North,Masiram an mangga digdi.,Masarap ang mangga dito.,The mangoes here are delicious.,synthetic_from_seed_277,False,masiram an mangga digdi
+bcl01216,test,caramoan_500.xlsx,218,bcl_North,Mangisda kita sa aga.,Mangingisda tayo sa umaga.,Let's go fishing in the morning.,synthetic_from_seed_277,False,mangisda kita sa aga
+bcl01218,test,caramoan_500.xlsx,220,bcl_North,Berde an libro ko.,Berde ang libro ko.,My book is green.,synthetic_from_seed_277,False,berde an libro ko
+bcl01222,test,caramoan_500.xlsx,224,bcl_North,Ikan akong siyam na bulaklak.,May siyam na bulaklak ako.,I have nine flowers.,synthetic_from_seed_277,False,ikan akong siyam na bulaklak
+bcl01223,test,caramoan_500.xlsx,225,bcl_North,Ikan akong pitong libro.,May pitong libro ako.,I have seven books.,synthetic_from_seed_277,False,ikan akong pitong libro
+bcl01225,test,caramoan_500.xlsx,227,bcl_North,Mauran sa udtong.,Uulan sa tanghali.,It's going to rain at noon.,synthetic_from_seed_277,False,mauran sa udtong
+bcl01226,test,caramoan_500.xlsx,228,bcl_North,Mauran sa aga.,Uulan sa umaga.,It's going to rain in the morning.,synthetic_from_seed_277,False,mauran sa aga
+bcl01234,test,caramoan_500.xlsx,236,bcl_North,Magbasa kita ning libro sa banggi.,Magbasa tayo ng libro sa gabi.,Let's read a book at night.,synthetic_from_seed_277,False,magbasa kita ning libro sa banggi
+bcl01241,test,caramoan_500.xlsx,243,bcl_North,Harani na an tindahan.,Malapit na ang tindahan.,The store is near now.,synthetic_from_seed_277,False,harani na an tindahan
+bcl01243,test,caramoan_500.xlsx,245,bcl_North,Bakaron mo daw ako ning sibuyas.,Pakibilhan mo nga ako ng sibuyas.,Please buy me some onions.,synthetic_from_seed_277,False,bakaron mo daw ako ning sibuyas
+bcl01247,test,caramoan_500.xlsx,249,bcl_North,Mabakar kita ning gatas sa palengke.,Bibili tayo ng gatas sa palengke.,Let's buy milk at the market.,synthetic_from_seed_277,False,mabakar kita ning gatas sa palengke
+bcl01248,test,caramoan_500.xlsx,250,bcl_North,Mainit an buhangin ngunyan.,Mainit ang buhangin ngayon.,The sand is hot now.,synthetic_from_seed_277,False,mainit an buhangin ngunyan
+bcl01253,test,caramoan_500.xlsx,255,bcl_North,Ikan akong tulong lapis.,May tatlong lapis ako.,I have three pencils.,synthetic_from_seed_277,False,ikan akong tulong lapis
+bcl01254,test,caramoan_500.xlsx,256,bcl_North,Maduman ka ba sa palengke?,Pupunta ka ba sa palengke?,Are you going to the market?,synthetic_from_seed_277,False,maduman ka ba sa palengke
+bcl01261,test,caramoan_500.xlsx,263,bcl_North,Mag-ampo kita sa banggi.,Magdasal tayo sa gabi.,Let's pray at night.,synthetic_from_seed_277,False,mag-ampo kita sa banggi
+bcl01262,test,caramoan_500.xlsx,264,bcl_North,Magbasa kita ning libro sa aga.,Magbasa tayo ng libro sa umaga.,Let's read a book in the morning.,synthetic_from_seed_277,False,magbasa kita ning libro sa aga
+bcl01266,test,caramoan_500.xlsx,268,bcl_North,Ikan akong sarong baboy.,May isang baboy ako.,I have one pig.,synthetic_from_seed_277,False,ikan akong sarong baboy
+bcl01267,test,caramoan_500.xlsx,269,bcl_North,Berde an bado ko.,Berde ang damit ko.,My clothes are green.,synthetic_from_seed_277,False,berde an bado ko
+bcl01273,test,caramoan_500.xlsx,275,bcl_North,Malipot sa hapon.,Malamig sa hapon.,It's cold in the afternoon.,synthetic_from_seed_277,False,malipot sa hapon
+bcl01274,test,caramoan_500.xlsx,276,bcl_North,Pula an cellphone ko.,Pula ang cellphone ko.,My cellphone is red.,synthetic_from_seed_277,False,pula an cellphone ko
+bcl01276,test,caramoan_500.xlsx,278,bcl_North,Harayo pa an ilog?,Malayo pa ba ang ilog?,Is the river still far?,synthetic_from_seed_277,False,harayo pa an ilog
+bcl01282,test,caramoan_500.xlsx,284,bcl_North,Ikan akong anom na kalabaw.,May anim na kalabaw ako.,I have six carabaos.,synthetic_from_seed_277,False,ikan akong anom na kalabaw
+bcl01283,test,caramoan_500.xlsx,285,bcl_North,Mae na kitang manok.,Wala na tayong manok.,We have no more chicken.,synthetic_from_seed_277,False,mae na kitang manok
+bcl01286,test,caramoan_500.xlsx,288,bcl_North,Nagdadaragan an manok.,Tumatakbo ang manok.,The chicken is running.,synthetic_from_seed_277,False,nagdadaragan an manok
+bcl01292,test,caramoan_500.xlsx,294,bcl_North,Puti an bulaklak ko.,Puti ang bulaklak ko.,My flower is white.,synthetic_from_seed_277,False,puti an bulaklak ko
+bcl01293,test,caramoan_500.xlsx,295,bcl_North,Gamiton mo daw an bag.,Gamitin mo nga ang bag.,Please use the bag.,synthetic_from_seed_277,False,gamiton mo daw an bag
+bcl01294,test,caramoan_500.xlsx,296,bcl_North,Nagkakakan an baboy.,Kumakain ang baboy.,The pig is eating.,synthetic_from_seed_277,False,nagkakakan an baboy
+bcl01307,test,caramoan_500.xlsx,309,bcl_North,Itom an bangka ko.,Itim ang bangka ko.,My boat is black.,synthetic_from_seed_277,False,itom an bangka ko
+bcl01309,test,caramoan_500.xlsx,311,bcl_North,Ikan akong pitong kurasmag.,May pitong pusa ako.,I have seven cats.,synthetic_from_seed_277,False,ikan akong pitong kurasmag
+bcl01310,test,caramoan_500.xlsx,312,bcl_North,Ikan akong walong libro.,May walong libro ako.,I have eight books.,synthetic_from_seed_277,False,ikan akong walong libro
+bcl01331,test,caramoan_500.xlsx,333,bcl_North,Lutuon mo daw an manok.,Lutuin mo nga ang manok.,Please cook the chicken.,synthetic_from_seed_277,False,lutuon mo daw an manok
+bcl01337,test,caramoan_500.xlsx,339,bcl_North,Ikan akong siyam na ido.,May siyam na aso ako.,I have nine dogs.,synthetic_from_seed_277,False,ikan akong siyam na ido
+bcl01345,test,caramoan_500.xlsx,347,bcl_North,Mahangin sa aga.,Mahangin sa umaga.,It's windy in the morning.,synthetic_from_seed_277,False,mahangin sa aga
+bcl01350,test,caramoan_500.xlsx,352,bcl_North,Marhay na hapon.,Magandang hapon.,Good afternoon.,synthetic_from_seed_277,False,marhay na hapon
+bcl01354,test,caramoan_500.xlsx,356,bcl_North,Ikan akong limang saging.,May limang saging ako.,I have five bananas.,synthetic_from_seed_277,False,ikan akong limang saging
+bcl01355,test,caramoan_500.xlsx,357,bcl_North,Ikan akong limang manok.,May limang manok ako.,I have five chickens.,synthetic_from_seed_277,False,ikan akong limang manok
+bcl01357,test,caramoan_500.xlsx,359,bcl_North,Sain an ido?,Nasaan ang aso?,Where is the dog?,synthetic_from_seed_277,False,sain an ido
+bcl01363,test,caramoan_500.xlsx,365,bcl_North,Ikan akong pitong baboy.,May pitong baboy ako.,I have seven pigs.,synthetic_from_seed_277,False,ikan akong pitong baboy
+bcl01367,test,caramoan_500.xlsx,369,bcl_North,Mauran sa banggi.,Uulan sa gabi.,It's going to rain at night.,synthetic_from_seed_277,False,mauran sa banggi
+bcl01374,test,caramoan_500.xlsx,376,bcl_North,Ikan akong sampulong kalabaw.,May sampung kalabaw ako.,I have ten carabaos.,synthetic_from_seed_277,False,ikan akong sampulong kalabaw
+bcl01378,test,caramoan_500.xlsx,380,bcl_North,Masiram an mantika digdi.,Masarap ang mantika dito.,The cooking oil here is delicious.,synthetic_from_seed_277,False,masiram an mantika digdi
+bcl01379,test,caramoan_500.xlsx,381,bcl_North,Nagdadaragan an baboy.,Tumatakbo ang baboy.,The pig is running.,synthetic_from_seed_277,False,nagdadaragan an baboy
+bcl01393,test,caramoan_500.xlsx,395,bcl_North,Malipot an tubig sa dagat.,Malamig ang tubig sa dagat.,The water in the sea is cold.,synthetic_from_seed_277,False,malipot an tubig sa dagat
+bcl01395,test,caramoan_500.xlsx,397,bcl_North,Gamiton mo daw an samhod.,Gamitin mo nga ang walis tambo.,Please use the broom.,synthetic_from_seed_277,False,gamiton mo daw an samhod
+bcl01396,test,caramoan_500.xlsx,398,bcl_North,Masiram an gatas digdi.,Masarap ang gatas dito.,The milk here is delicious.,synthetic_from_seed_277,False,masiram an gatas digdi
+bcl01404,test,caramoan_500.xlsx,406,bcl_North,Harani na an ilog.,Malapit na ang ilog.,The river is near now.,synthetic_from_seed_277,False,harani na an ilog
+bcl01408,test,caramoan_500.xlsx,410,bcl_North,Nagdadaragan an kurasmag.,Tumatakbo ang pusa.,The cat is running.,synthetic_from_seed_277,False,nagdadaragan an kurasmag
+bcl01410,test,caramoan_500.xlsx,412,bcl_North,Asul an tsinelas ko.,Asul ang tsinelas ko.,My slippers are blue.,synthetic_from_seed_277,False,asul an tsinelas ko
+bcl01413,test,caramoan_500.xlsx,415,bcl_North,Pula an libro ko.,Pula ang libro ko.,My book is red.,synthetic_from_seed_277,False,pula an libro ko
+bcl01414,test,caramoan_500.xlsx,416,bcl_North,Maglaro kita sa banggi.,Maglaro tayo sa gabi.,Let's play at night.,synthetic_from_seed_277,False,maglaro kita sa banggi
+bcl01416,test,caramoan_500.xlsx,418,bcl_North,Mabakar kita ning isda sa palengke.,Bibili tayo ng isda sa palengke.,Let's buy fish at the market.,synthetic_from_seed_277,False,mabakar kita ning isda sa palengke
+bcl01418,test,caramoan_500.xlsx,420,bcl_North,Ikan misa ngunyan na aga.,May misa ngayong umaga.,There is Mass this morning.,synthetic_from_seed_277,False,ikan misa ngunyan na aga
+bcl01419,test,caramoan_500.xlsx,421,bcl_North,Pula an lapis ko.,Pula ang lapis ko.,My pencil is red.,synthetic_from_seed_277,False,pula an lapis ko
+bcl01421,test,caramoan_500.xlsx,423,bcl_North,Lutuon mo daw an mangga.,Lutuin mo nga ang mangga.,Please cook the mangoes.,synthetic_from_seed_277,False,lutuon mo daw an mangga
+bcl01425,test,caramoan_500.xlsx,427,bcl_North,Dilaw an papel ko.,Dilaw ang papel ko.,My paper is yellow.,synthetic_from_seed_277,False,dilaw an papel ko
+bcl01440,test,caramoan_500.xlsx,442,bcl_North,Mabakar kita ning asukar sa palengke.,Bibili tayo ng asukal sa palengke.,Let's buy sugar at the market.,synthetic_from_seed_277,False,mabakar kita ning asukar sa palengke
+bcl01443,test,caramoan_500.xlsx,445,bcl_North,Ikan akong sarong saging.,May isang saging ako.,I have one banana.,synthetic_from_seed_277,False,ikan akong sarong saging
+bcl01450,test,caramoan_500.xlsx,452,bcl_North,Mahadlok ako sa ido.,Takot ako sa aso.,I'm afraid of the dog.,synthetic_from_seed_277,False,mahadlok ako sa ido
+bcl01451,test,caramoan_500.xlsx,453,bcl_North,Magsayaw kita sa aga.,Sumayaw tayo sa umaga.,Let's dance in the morning.,synthetic_from_seed_277,False,magsayaw kita sa aga
+bcl01454,test,caramoan_500.xlsx,456,bcl_North,Ikan akong sampulong saging.,May sampung saging ako.,I have ten bananas.,synthetic_from_seed_277,False,ikan akong sampulong saging
+bcl01456,test,caramoan_500.xlsx,458,bcl_North,Mainit ngunyan.,Mainit ngayon.,It's hot now.,synthetic_from_seed_277,False,mainit ngunyan
+bcl01457,test,caramoan_500.xlsx,459,bcl_North,Mabakar kita ning tinapay sa palengke.,Bibili tayo ng tinapay sa palengke.,Let's buy bread at the market.,synthetic_from_seed_277,False,mabakar kita ning tinapay sa palengke
+bcl01458,test,caramoan_500.xlsx,460,bcl_North,Pula an papel ko.,Pula ang papel ko.,My paper is red.,synthetic_from_seed_277,False,pula an papel ko
+bcl01460,test,caramoan_500.xlsx,462,bcl_North,Magkanta kita sa hapon.,Kumanta tayo sa hapon.,Let's sing in the afternoon.,synthetic_from_seed_277,False,magkanta kita sa hapon
+bcl01467,test,caramoan_500.xlsx,469,bcl_North,Maogma ako na makita ka.,Masaya akong makita ka.,I'm glad to see you.,synthetic_from_seed_277,False,maogma ako na makita ka
+bcl01472,test,caramoan_500.xlsx,474,bcl_North,Asul an lapis ko.,Asul ang lapis ko.,My pencil is blue.,synthetic_from_seed_277,False,asul an lapis ko
+bcl01473,test,caramoan_500.xlsx,475,bcl_North,Ikan akong sarong lapis.,May isang lapis ako.,I have one pencil.,synthetic_from_seed_277,False,ikan akong sarong lapis
+bcl01474,test,caramoan_500.xlsx,476,bcl_North,Magsurat kita sa hapon.,Magsulat tayo sa hapon.,Let's write in the afternoon.,synthetic_from_seed_277,False,magsurat kita sa hapon
+bcl01477,test,caramoan_500.xlsx,479,bcl_North,Ikan akong siyam na kalabaw.,May siyam na kalabaw ako.,I have nine carabaos.,synthetic_from_seed_277,False,ikan akong siyam na kalabaw
+bcl01484,test,caramoan_500.xlsx,486,bcl_North,Ikan akong walong lapis.,May walong lapis ako.,I have eight pencils.,synthetic_from_seed_277,False,ikan akong walong lapis
+bcl01488,test,caramoan_500.xlsx,490,bcl_North,Ikan akong limang kalabaw.,May limang kalabaw ako.,I have five carabaos.,synthetic_from_seed_277,False,ikan akong limang kalabaw
+bcl01492,test,caramoan_500.xlsx,494,bcl_North,Ikan akong siyam na baboy.,May siyam na baboy ako.,I have nine pigs.,synthetic_from_seed_277,False,ikan akong siyam na baboy
+bcl01494,test,caramoan_500.xlsx,496,bcl_North,Mag-ampo kita sa aga.,Magdasal tayo sa umaga.,Let's pray in the morning.,synthetic_from_seed_277,False,mag-ampo kita sa aga
+bcl01495,test,caramoan_500.xlsx,497,bcl_North,Magsimba kita sa hapon.,Magsisimba tayo sa hapon.,Let's go to church in the afternoon.,synthetic_from_seed_277,False,magsimba kita sa hapon
+bcl01498,test,caramoan_500.xlsx,500,bcl_North,Mag-aral kita sa aga.,Mag-aral tayo sa umaga.,Let's study in the morning.,synthetic_from_seed_277,False,mag-aral kita sa aga
+bcl01499,test,caramoan_500.xlsx,501,bcl_North,Mae na kitang tinapay.,Wala na tayong tinapay.,We have no more bread.,synthetic_from_seed_277,False,mae na kitang tinapay
